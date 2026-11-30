@@ -1,0 +1,204 @@
+id;nome;url;categoria;preco;preco_regular;em_estoque;tem_imagem;qtd_imagens;imagem_principal_id;tam_descricao_curta_aprox;tam_descricao_aprox;marca;tem_amperagem_no_nome
+90748;Bateria Auxiliar Moura MX10E;https://awrbaterias.com.br/produto/bateria-auxiliar-moura-mx10e-pronta-entrega/;Automotiva;550.00;550.00;true;sim;1;90749;430;1600;Moura;nao
+90747;Bateria Auxiliar Moura 12Ah MX12E;https://awrbaterias.com.br/produto/bateria-moura-auxiliar-mx12e-pronta-entrega/;Automotiva;630.00;630.00;true;sim;1;90750;410;2150;Moura;sim
+90744;Bateria Náutica Moura Boat 105Ah 12MB105;https://awrbaterias.com.br/produto/bateria-moura-boat-12mb105-105ah-pronta-entrega-para-barcos/;Náutica;1310.00;1310.00;true;sim;1;90745;300;2480;Moura;sim
+90619;Bateria Heliar 48Ah H48BE;https://awrbaterias.com.br/produto/bateria-heliar-45ah-h45be/;Automotiva;440.00;440.00;true;sim;1;90538;400;2070;Heliar;sim
+90618;Bateria Heliar 40Ah H40JD Polo JIS;https://awrbaterias.com.br/produto/bateria-heliar-40ah-h40jis/;Automotiva;449.00;449.00;true;sim;2;90530;450;2140;Heliar;sim
+90617;Bateria Heliar Frota EFB 225Ah HEFB225TE;https://awrbaterias.com.br/produto/heliar-frota-hefb225te/;Automotiva;1949.00;1949.00;true;sim;1;90741;430;1610;Heliar;sim
+90614;Bateria Moura 12V 33Ah Ciclo Profundo 12MDC33 para Cadeira de Rodas;https://awrbaterias.com.br/produto/bateria-12v-33ah-ciclo-profundo-cadeira-de-rodas-moura/;Cadeira de Rodas,Estacionária;830.00;830.00;true;sim;2;90616;415;1900;Moura;sim
+90611;Bateria Moura 12V 26Ah Ciclo Profundo 12MDC26 para Cadeira de Rodas;https://awrbaterias.com.br/produto/bateria-12v-26ah-ciclo-profundo-cadeira-de-rodas-moura/;Cadeira de Rodas,Estacionária;610.00;610.00;true;sim;2;90612;415;1870;Moura;sim
+90609;Bateria Moura 12V 5Ah 12MVA-5 para Nobreak;https://awrbaterias.com.br/produto/bateria-moura-12v-5ah/;Estacionária;150.00;150.00;true;sim;1;90610;405;1590;Moura;sim
+90608;Bateria Moura EFB 225Ah MF225PE para Caminhão;https://awrbaterias.com.br/produto/bateria-moura-mf225-pe/;Automotiva;2020.00;2020.00;true;sim;1;90607;415;3070;Moura;sim
+90606;Bateria Moura EFB 225Ah M225PD para Caminhão;https://awrbaterias.com.br/produto/bateria-moura-mf225-pd/;Automotiva;2020.00;2020.00;true;sim;1;90607;?;2300;Moura;sim
+90605;Bateria Excell 95Ah EXF95MD;https://awrbaterias.com.br/produto/baterias-excell-free-95ah-exf95md/;Automotiva;639.00;639.00;true;sim;2;90598;415;2400;Excell;sim
+90604;Bateria Zetta 150Ah Z150D para Caminhão;https://awrbaterias.com.br/produto/bateria-zetta-150ah/;Automotiva;1150.00;1150.00;true;sim;1;91197;400;3800;Zetta;sim
+90603;Bateria Moura 100Ah M100QD;https://awrbaterias.com.br/produto/bateria-moura-100ah-2/;Automotiva;1000.00;1000.00;true;sim;1;91199;430;1800;Moura;sim
+90602;Bateria Moura 50Ah M50JL – Polo Esquerdo;https://awrbaterias.com.br/produto/bateria-moura-50ah-12v-m50jl/;Automotiva;545.00;545.00;true;sim;1;90519;400;1400;Moura;sim
+90601;Bateria Moura 50Ah M50JD;https://awrbaterias.com.br/produto/bateria-moura-50ah-12v-m50d/;Automotiva;529.00;529.00;true;sim;1;90519;395;1200;Moura;sim
+90600;Bateria Excell 45Ah EXF45BD;https://awrbaterias.com.br/produto/bateria-excell-free-45ah-exf45bd/;Automotiva;339.00;339.00;true;sim;2;90628;430;2500;Excell;sim
+90599;Bateria Moura 80Ah M80RE;https://awrbaterias.com.br/produto/bateria-moura-80ah-m80re/;Automotiva;955.00;955.00;true;sim;1;90595;415;2800;Moura;sim
+90477;Bateria de Moto Motobatt MBTX9U;https://awrbaterias.com.br/produto/bateria-motobatt-mbtx9u/;Moto;596.00;596.00;true;sim;5;90478;350;1250;Motobatt;nao
+90472;Bateria Eletran 60Ah 60APD;https://awrbaterias.com.br/produto/bateria-eletran-60apd/;Automotiva;329.00;329.00;true;sim;1;90517;425;1400;Eletran;sim
+90464;Bateria de Moto Motobatt 20Ah MB51814;https://awrbaterias.com.br/produto/motobatt-mb51814/;Moto;1110.00;1110.00;true;sim;2;90466;370;780;Motobatt;sim
+90462;Bateria de Moto Motobatt 33Ah MBTX30U HD;https://awrbaterias.com.br/produto/motobatt-mbtx30uhd/;Moto;1540.00;1540.00;true;sim;2;90463;420;2100;Motobatt;sim
+90459;Bateria de Moto Motobatt 19Ah MBTX16U;https://awrbaterias.com.br/produto/motobatt-mbtx16u/;Moto;1040.00;1040.00;true;sim;2;90461;380;2100;Motobatt;sim
+90457;Bateria de Moto Motobatt MBTX14S;https://awrbaterias.com.br/produto/motobatt-mbtx14s/;Moto;610.00;610.00;true;sim;2;90458;360;1350;Motobatt;nao
+90456;Bateria de Moto Motobatt 16,5Ah MBTX14AU;https://awrbaterias.com.br/produto/motobatt-mbtx14au/;Moto;872.00;872.00;true;sim;2;90455;380;750;Motobatt;sim
+90454;Bateria de Moto Motobatt MBT12B4;https://awrbaterias.com.br/produto/motobatt-mbt12b4/;Moto;680.00;680.00;true;sim;2;90455;360;690;Motobatt;nao
+90452;Bateria de Moto Motobatt 14Ah MB12U;https://awrbaterias.com.br/produto/motobatt-mb12u/;Moto;725.00;725.00;true;sim;2;90453;370;1660;Motobatt;sim
+90450;Bateria de Moto Motobatt MB10U;https://awrbaterias.com.br/produto/motobatt-mb10u/;Moto;852.00;852.00;true;sim;2;90451;340;620;Motobatt;nao
+90448;Bateria de Moto Motobatt MB7BB;https://awrbaterias.com.br/produto/motobatt-mb7bb/;Moto;515.00;515.00;true;sim;2;90449;355;670;Motobatt;nao
+90446;Bateria de Moto Motobatt MB7U;https://awrbaterias.com.br/produto/motobatt-mb7u/;Moto;470.00;470.00;true;sim;2;90447;340;700;Motobatt;nao
+90442;Bateria Motobatt 25Ah MBEV25G para Moto e Scooter Elétrica;https://awrbaterias.com.br/produto/motobatt-mbev25g/;Moto;525.00;525.00;true;sim;2;90443;390;385;Motobatt;sim
+90440;Bateria de Moto Motobatt 6,5Ah MBTZ7S;https://awrbaterias.com.br/produto/motobatt-mbtz7s/;Moto;525.00;525.00;true;sim;2;90441;365;?;Motobatt;sim
+90439;Bateria de Moto Motobatt 5Ah MF5L;https://awrbaterias.com.br/produto/motobatt-mf5l/;Moto;220.00;220.00;true;sim;2;90437;345;680;Motobatt;sim
+90436;Bateria de Moto Motobatt MTZ5BR;https://awrbaterias.com.br/produto/motobatt-mtz5br/;Moto;210.00;210.00;true;sim;2;90437;333;585;Motobatt;nao
+90435;Bateria de Moto Motobatt 7Ah MTX7A;https://awrbaterias.com.br/produto/motobatt-mtx7a/;Moto;220.00;220.00;true;sim;2;90434;362;618;Motobatt;sim
+90433;Bateria Motobatt MTX7L AGM 12V 7Ah;https://awrbaterias.com.br/produto/motobatt-mtx7l/;Moto;272.00;272.00;true;sim;2;90434;143;289;Motobatt;sim
+90431;Bateria de Moto Motobatt 5Ah MTX5AL;https://awrbaterias.com.br/produto/motobatt-mtx5al/;Moto;269.00;269.00;true;sim;2;90432;347;641;Motobatt;sim
+466;Bateria eCON 72Ah EFB Start-Stop;https://awrbaterias.com.br/produto/bateria-econ-72ah-efb/;Alta Performance;859.00;859.00;true;sim;1;468;327;1770;eCON;sim
+465;Bateria eCON 60Ah EFB Start-Stop;https://awrbaterias.com.br/produto/bateria-econ-60ah-efb/;Alta Performance;599.00;599.00;true;sim;1;468;408;1600;eCON;sim
+464;Bateria eCON 80Ah AGM Start-Stop;https://awrbaterias.com.br/produto/bateria-econ-80ah-agm/;Alta Performance;2100.00;2100.00;true;sim;1;467;393;1000;eCON;sim
+463;Bateria eCON 70Ah AGM Start-Stop;https://awrbaterias.com.br/produto/bateria-econ-70ah-agm/;Alta Performance;1700.00;1700.00;true;sim;1;467;393;1000;eCON;sim
+462;Bateria eCON 60Ah AGM Start-Stop;https://awrbaterias.com.br/produto/bateria-econ-60ah-agm/;Alta Performance;1129.00;1129.00;true;sim;1;467;393;1000;eCON;sim
+456;Bateria Heliar 72Ah EFB Start-Stop;https://awrbaterias.com.br/produto/bateria-heliar-efb-72ah/;Automotiva;920.00;920.00;true;sim;1;90523;415;1500;Heliar;sim
+455;Bateria Heliar 90Ah Super Free – Original de Montadora;https://awrbaterias.com.br/produto/bateria-heliar-90ah/;Automotiva;875.00;875.00;true;sim;1;90520;427;1600;Heliar;sim
+432;Bateria Heliar 50Ah HE50GD;https://awrbaterias.com.br/produto/bateria-heliar-he50gd/;Automotiva;485.00;485.00;true;sim;1;90538;422;1300;Heliar;sim
+431;Bateria Heliar 45Ah H45JE;https://awrbaterias.com.br/produto/bateria-heliar-h45je/;Automotiva;585.00;585.00;true;sim;2;90530;410;2200;Heliar;sim
+430;Bateria Heliar 40Ah H40JD;https://awrbaterias.com.br/produto/bateria-heliar-40ah/;Automotiva;449.00;449.00;true;sim;2;90530;410;1900;Heliar;sim
+429;Bateria Heliar Frota 200Ah HS200TD;https://awrbaterias.com.br/produto/bateria-hs200td/;Automotiva;1765.00;1765.00;true;sim;2;90528;400;2200;Heliar;sim
+428;Bateria Heliar Frota 180Ah HT180TE;https://awrbaterias.com.br/produto/bateria-hs180te/;Automotiva;1320.00;1320.00;true;sim;2;90528;420;2300;Heliar;sim
+427;Bateria Heliar Frota 180Ah HT180TD;https://awrbaterias.com.br/produto/bateria-hs180td/;Automotiva;1320.00;1320.00;true;sim;2;90528;420;2000;Heliar;sim
+426;Bateria Heliar Frota 150Ah HS150TD;https://awrbaterias.com.br/produto/bateria-hs150td/;Automotiva;1215.00;1215.00;true;sim;2;90528;400;2000;Heliar;sim
+425;Bateria H180TE 180Ah Original | Entrega e Instalação Rápida;https://awrbaterias.com.br/produto/bateria-h180te/;Automotiva;1449.00;1449.00;true;sim;2;90528;390;2900;(sem marca);sim
+422;Bateria Zetta 100Ah Z100E;https://awrbaterias.com.br/produto/bateria-zetta-100ah/;Automotiva;799.00;799.00;true;sim;2;90522;450;3000;Zetta;sim
+421;Bateria de Moto Motobatt 21Ah MBTX20U HD;https://awrbaterias.com.br/produto/motobatt-mbtx20u-hd/;Moto;1085.00;1085.00;true;sim;2;450;400;3300;Motobatt;sim
+420;Bateria de Moto Motobatt 14Ah MBTX12UHD;https://awrbaterias.com.br/produto/motobatt-mbtx12uhd/;Moto;729.00;729.00;true;sim;2;449;375;4000;Motobatt;sim
+419;Bateria de Moto Motobatt MBTZ10S;https://awrbaterias.com.br/produto/bateria-motobatt-mbtz10s-ytz10s-ytx7abs/;Moto;559.00;559.00;true;sim;2;90567;290;3000;Motobatt;nao
+418;Bateria de Moto Motobatt 9Ah MBT9B4;https://awrbaterias.com.br/produto/bateria-motobatt-mbt9b4/;Moto;559.00;559.00;true;sim;2;447;355;2100;Motobatt;sim
+417;Bateria de Moto Motobatt 9Ah MTX9A;https://awrbaterias.com.br/produto/bateria-motobatt-mtx9a/;Moto;359.00;359.00;true;sim;2;90572;310;4000;Motobatt;sim
+416;Bateria de Moto Motobatt 5Ah MTX5L;https://awrbaterias.com.br/produto/bateria-motobatt-mtx5l/;Moto;220.00;220.00;true;sim;2;90569;345;940;Motobatt;sim
+415;Bateria Motobatt MTX7L AGM 12V 7Ah;https://awrbaterias.com.br/produto/bateria-motobatt-mtx7l/;Moto;240.00;240.00;true;sim;2;444;145;900;Motobatt;sim
+414;Bateria H180TD | Entrega e Instalação Grátis;https://awrbaterias.com.br/produto/bateria-h180td/;Automotiva;1400.00;1400.00;true;sim;2;255;345;2800;(sem marca);nao
+413;Bateria Heliar Frota 150Ah H150TD;https://awrbaterias.com.br/produto/bateria-h150-td/;Automotiva;1215.00;1215.00;true;sim;2;90528;430;2200;Heliar;sim
+412;Bateria Excell 75Ah EXF75ND;https://awrbaterias.com.br/produto/bateria-excell-free-75ah-2/;Automotiva;579.00;579.00;true;sim;2;362;390;1900;Excell;sim
+411;Bateria Excell 60Ah EXF60DPD;https://awrbaterias.com.br/produto/bateria-excell-60ah-2/;Automotiva;369.00;369.00;true;sim;2;90593;410;1950;Excell;sim
+381;Bateria Zetta 180Ah Z180E para Caminhão – Polo Esquerdo;https://awrbaterias.com.br/produto/bateria-zetta-180ah-esquerda/;Automotiva;1150.00;1150.00;true;sim;1;90521;430;3200;Zetta;sim
+380;Bateria Zetta 180Ah Z180D para Caminhão – Polo Direito;https://awrbaterias.com.br/produto/bateria-zetta-180ah-direita/;Automotiva;1109.00;1109.00;true;sim;2;90521;420;3050;Zetta;sim
+377;Bateria Eletran 50Ah 50APD;https://awrbaterias.com.br/produto/bateria-eletran-50apd/;Automotiva;359.00;359.00;true;sim;1;402;410;1950;Eletran;sim
+375;Bateria Heliar 50Ah EFB Start-Stop HEFB50GD;https://awrbaterias.com.br/produto/bateria-heliar-hefb50gd/;Automotiva;699.00;699.00;true;sim;1;231;430;2100;Heliar;sim
+374;Bateria Moura 50Ah EFB Start-Stop MF50ED;https://awrbaterias.com.br/produto/bateria-moura-efb-50ah/;Alta Performance,Automotiva;710.00;710.00;true;sim;1;90518;430;2300;Moura;sim
+373;Bateria Zetta 50Ah Z50ED;https://awrbaterias.com.br/produto/bateria-zetta-50ah/;Automotiva;389.00;389.00;true;sim;3;91264;390;2950;Zetta;sim
+371;Bateria Zetta 70Ah Z70D;https://awrbaterias.com.br/produto/bateria-zetta-70ah/;Automotiva;579.00;579.00;true;sim;3;91304;415;2400;Zetta;sim
+370;Bateria Excell 210Ah EXF-210OD para Caminhão;https://awrbaterias.com.br/produto/bateria-excell-exf-210od/;Automotiva;1299.00;1299.00;true;sim;1;399;415;1050;Excell;sim
+369;Bateria Excell 225Ah EXF-225OE para Caminhão;https://awrbaterias.com.br/produto/bateria-excell-evolution-exf-225oe-12v-225ah/;Automotiva;1229.00;1229.00;true;sim;1;398;415;1050;Excell;sim
+368;Bateria Excell Super Premium 75Ah EXP-75PSD;https://awrbaterias.com.br/produto/bateria-excell-super-premium-exp-75psd/;Automotiva;579.00;579.00;true;sim;1;397;430;1000;Excell;sim
+364;Bateria Excell 40Ah EXF40JXD;https://awrbaterias.com.br/produto/bateria-excell-free-40ah-exf40jxd/;Automotiva;409.00;409.00;true;sim;1;393;390;1800;Excell;sim
+363;Bateria Excell 75Ah EXF75PSD;https://awrbaterias.com.br/produto/bateria-excell-free-75ah/;Automotiva;579.00;579.00;true;sim;3;90593;415;?;Excell;sim
+351;Bateria Excell Super Premium 70Ah EX70NE;https://awrbaterias.com.br/produto/bateria-excell-70ah/;Automotiva;499.00;499.00;true;sim;1;362;420;1300;Excell;sim
+349;Bateria Heliar 65Ah Super Free – Original de Montadora;https://awrbaterias.com.br/produto/bateria-heliar-65ah/;Automotiva;579.00;579.00;true;sim;1;90538;380;2400;Heliar;sim
+348;Bateria Moura 80Ah M80CD;https://awrbaterias.com.br/produto/bateria-moura-80ah-m80cd/;Automotiva;939.00;939.00;true;sim;1;90519;420;2000;Moura;sim
+347;Bateria Moura 80Ah EFB Start-Stop MF80CD;https://awrbaterias.com.br/produto/bateria-moura-efb-80ah/;Automotiva;1199.00;1199.00;true;sim;2;90518;400;1900;Moura;sim
+340;Bateria Excell 180Ah EXF-180SE para Caminhão;https://awrbaterias.com.br/produto/bateria-excell-free-180ah-exf-180-se/;Automotiva;1099.00;1099.00;true;sim;1;90556;400;1000;Excell;sim
+339;Bateria Excell 150Ah EX150TD para Caminhão;https://awrbaterias.com.br/produto/bateria-excell-150ah/;Automotiva;839.00;839.00;true;sim;4;91253;380;1300;Excell;sim
+338;Bateria Excell 180Ah EX180TD para Caminhão;https://awrbaterias.com.br/produto/bateria-excell-free-180ah-exf-180-te/;Automotiva;1099.00;1099.00;true;sim;1;90551;300;800;Excell;sim
+337;Bateria Excell 180Ah EX180 para Caminhão;https://awrbaterias.com.br/produto/bateria-excell-180ah/;Automotiva;1099.00;1099.00;true;sim;1;90555;330;800;Excell;sim
+334;Bateria Zetta 45Ah Z45D;https://awrbaterias.com.br/produto/bateria-zetta-45ah/;Automotiva;379.00;379.00;true;sim;1;91306;420;2100;Zetta;sim
+333;Bateria Moura 72Ah EFB Start-Stop MF72LD;https://awrbaterias.com.br/produto/bateria-moura-efb-72ah/;Automotiva;969.00;969.00;true;sim;1;90518;400;1500;Moura;sim
+332;Kit 4 Baterias Global 12V 16Ah Ciclo Profundo EV12-16;https://awrbaterias.com.br/produto/4-bateria-seladas-global-ciclo-profundo-ev-12v-16ah2/;Estacionária;1596.00;1596.00;true;sim;2;356;320;1200;Global;sim
+331;Bateria Global 16Ah EV12-16 Ciclo Profundo;https://awrbaterias.com.br/produto/bateria-selada-global-ciclo-profundo-ev-12v-16ah/;Estacionária;399.00;399.00;true;sim;1;356;280;?;Global;sim
+330;Kit 4 Baterias Global 12V 27Ah Ciclo Profundo EV12-27;https://awrbaterias.com.br/produto/4-baterias-global-ciclo-profundo-ev12-27/;Estacionária;2200.00;2200.00;true;sim;2;90565;300;2800;Global;sim
+317;Bateria Global EV12-27 Ciclo Profundo;https://awrbaterias.com.br/produto/bateria-global-ciclo-profundo-ev12-27/;Estacionária;550.00;550.00;true;sim;1;355;270;2850;Global;nao
+314;Bateria Náutica Moura Boat 220Ah 12MB220;https://awrbaterias.com.br/produto/bateria-moura-boat-12mb220-220ah/;Náutica;2080.00;2080.00;true;sim;1;90746;280;2300;Moura;sim
+313;Bateria Náutica Moura Boat 150Ah 12MB150;https://awrbaterias.com.br/produto/bateria-moura-boat-12mb150-150ah/;Náutica;1630.00;1630.00;true;sim;1;90746;345;2300;Moura;sim
+312;Bateria Estacionária Moura 220Ah 12MN220;https://awrbaterias.com.br/produto/bateria-estacionaria-moura-nobreak-220ah/;Estacionária;1599.00;1599.00;true;sim;2;90766;350;1500;Moura;sim
+311;Bateria Estacionária Moura NoBreak 12MN3000;https://awrbaterias.com.br/produto/bateria-estacionaria-moura-nobreak-12mn3000/;Estacionária;1310.00;1310.00;true;sim;2;90766;350;1500;Moura;nao
+310;Bateria Estacionária Moura NoBreak 150Ah 12MN2500;https://awrbaterias.com.br/produto/bateria-estacionaria-moura-nobreak-12mn2500/;Estacionária;1199.00;1199.00;true;sim;4;91266;380;2500;Moura;sim
+309;Bateria Estacionária Moura NoBreak 12MN2000;https://awrbaterias.com.br/produto/bateria-estacionaria-moura-nobreak-12mn2000/;Estacionária;800.00;800.00;true;sim;4;91266;350;2200;Moura;nao
+308;Bateria Estacionária Moura NoBreak 12MN1500;https://awrbaterias.com.br/produto/bateria-estacionaria-moura-nobreak-12mn1500/;Estacionária;699.00;699.00;true;sim;2;90765;350;1500;Moura;nao
+307;Bateria Estacionária Moura NoBreak 12MN1300;https://awrbaterias.com.br/produto/bateria-estacionaria-moura-nobreak-12mn1300/;Estacionária;539.00;539.00;true;sim;?;90765;350;1500;Moura;nao
+306;Bateria Estacionária Moura NoBreak 12MN1000;https://awrbaterias.com.br/produto/bateria-estacionaria-moura-nobreak-60ah/;Estacionária;479.00;479.00;true;sim;2;90765;350;1700;Moura;nao
+305;Bateria Estacionária Moura NoBreak 12MN700;https://awrbaterias.com.br/produto/bateria-estacionaria-moura-nobreak-12mn700/;Estacionária;439.00;439.00;true;sim;2;90765;350;1700;Moura;nao
+304;Bateria Estacionária Moura NoBreak 40Ah 12MN500;https://awrbaterias.com.br/produto/bateria-estacionaria-moura-nobreak-12mn500/;Estacionária;379.00;379.00;true;sim;4;90765;380;2300;Moura;sim
+293;Bateria Estacionária Moura NoBreak 30Ah 12MN300;https://awrbaterias.com.br/produto/bateria-estacionaria-moura-nobreak-12mn300/;Estacionária;339.00;339.00;true;sim;6;90767;340;2500;Moura;sim
+292;Kit 4 Baterias Moura 12V 9Ah para Nobreak;https://awrbaterias.com.br/produto/jogo-de-4-bateria-moura-12v-9ah/;Estacionária;729.00;729.00;true;sim;1;343;365;1900;Moura;sim
+291;Kit 4 Baterias Moura 12V 7Ah para Nobreak;https://awrbaterias.com.br/produto/jogo-com-4-bateria-moura-12v-7ah/;Estacionária;520.00;520.00;true;sim;1;342;360;1800;Moura;sim
+290;Bateria Estacionária Moura 18Ah 12MVA-18;https://awrbaterias.com.br/produto/bateria-moura-12mva-18/;Estacionária;459.00;459.00;true;sim;1;90771;400;3000;Moura;sim
+289;Bateria Moura 12V 12Ah 12MVA-12;https://awrbaterias.com.br/produto/bateria-moura-moto-12mva-12ah/;Estacionária;300.00;300.00;true;sim;2;90770;330;1700;Moura;sim
+288;Bateria Estacionária Freedom DF500 40Ah;https://awrbaterias.com.br/produto/bateria-estacionaria-freedom-df500/;Estacionária;349.00;349.00;true;sim;4;90721;390;3000;Freedom;sim
+287;Bateria de Moto Moura MV19-DI;https://awrbaterias.com.br/produto/bateria-moura-para-moto-mv19ah/;Moto;620.00;620.00;true;sim;2;327;380;680;Moura;nao
+286;Bateria de Moto Moura MV12-DI (YB12AL-A);https://awrbaterias.com.br/produto/bateria-moura-moto-mv12-di-ref-yuasa-yb12al-a/;Moto;540.00;540.00;true;sim;1;326;400;680;Moura;nao
+285;Bateria de Moto Moura MV12-E;https://awrbaterias.com.br/produto/bateria-moura-moto-mv12-ei-ref-yuasa/;Moto;540.00;540.00;true;sim;1;325;380;680;Moura;nao
+284;Bateria de Moto Moura MV8-E;https://awrbaterias.com.br/produto/bateria-moura-moto-mv8-e-ref-yuasa/;Moto;380.00;380.00;true;sim;1;324;380;?;Moura;nao
+283;Bateria de Moto Moura MV7X-E;https://awrbaterias.com.br/produto/bateria-moura-moto-mv7x-e-ref-yuasa/;Moto;340.00;340.00;true;sim;1;323;370;550;Moura;nao
+279;Bateria de Moto Moura MV5,5E;https://awrbaterias.com.br/produto/bateria-moura-moto-mv55-d-ref-yuasa/;Moto;300.00;300.00;true;sim;1;322;370;550;Moura;nao
+278;Bateria de Moto Moura MV5D;https://awrbaterias.com.br/produto/bateria-moura-moto-mv5d-ref-yuasa/;Moto;260.00;260.00;true;sim;1;321;370;550;Moura;nao
+277;Bateria de Moto Moura 30Ah MA30D;https://awrbaterias.com.br/produto/bateria-moura-moto-ma30d-ref-yuasa-yix30l-bs/;Moto;1460.00;1460.00;true;sim;1;320;410;1400;Moura;sim
+276;Bateria de Moto Moura 18Ah MA18D;https://awrbaterias.com.br/produto/bateria-moura-moto-ma18d-ref-yuasa/;Moto;760.00;760.00;true;sim;1;319;370;550;Moura;sim
+275;Bateria de Moto Moura 12Ah MA12E;https://awrbaterias.com.br/produto/bateria-moura-moto-ma12e-ref-yuasa/;Moto;520.00;520.00;true;sim;1;318;370;550;Moura;sim
+274;Bateria de Moto Moura MA12D;https://awrbaterias.com.br/produto/bateria-moura-moto-ma12d-ref-yuasa/;Moto;630.00;630.00;true;sim;1;303;370;550;Moura;nao
+273;Bateria de Moto Moura MA11E;https://awrbaterias.com.br/produto/bateria-moura-moto-ma11e-ref-yuasa/;Moto;670.00;670.00;true;sim;1;302;370;550;Moura;nao
+272;Bateria de Moto Moura MA10E;https://awrbaterias.com.br/produto/bateria-moura-moto-ma10e-ref-yuasa/;Moto;490.00;490.00;true;sim;1;301;370;550;Moura;nao
+271;Bateria de Moto Moura 9Ah MA9E;https://awrbaterias.com.br/produto/bateria-moura-moto-ma9e-ref-yuasa/;Moto;360.00;360.00;true;sim;1;300;365;550;Moura;sim
+270;Bateria de Moto Moura MA8,6E;https://awrbaterias.com.br/produto/bateria-moura-moto-ma86-ei-ref-yuasa/;Moto;430.00;430.00;true;sim;1;299;370;550;Moura;nao
+269;Bateria de Moto Moura MA8-E;https://awrbaterias.com.br/produto/bateria-moura-moto-ma8-ei-ref-yuasa/;Moto;320.00;320.00;true;sim;1;298;385;550;Moura;nao
+268;Bateria de Moto Moura MA6-E;https://awrbaterias.com.br/produto/bateria-moura-moto-ma6-ei-ref-yuasa/;Moto;290.00;290.00;true;sim;1;297;370;550;Moura;nao
+267;Bateria de Moto Moura 6Ah MA6D;https://awrbaterias.com.br/produto/bateria-moura-ma6d/;Moto;229.00;229.00;true;sim;1;296;360;1900;Moura;sim
+266;Bateria de Moto Moura 5Ah MA5D;https://awrbaterias.com.br/produto/bateria-moura-ma5d/;Moto;199.00;199.00;true;sim;1;295;390;1500;Moura;sim
+265;Bateria Moura 92Ah AGM Start-Stop MA92QD;https://awrbaterias.com.br/produto/bateria-moura-agm-92ah/;Alta Performance,Automotiva;2809.00;2809.00;true;sim;1;90524;420;2700;Moura;sim
+264;Bateria Moura 60Ah AGM Start-Stop MA60AD;https://awrbaterias.com.br/produto/bateria-moura-agm-60-60ah/;Alta Performance,Automotiva;1479.00;1479.00;true;sim;1;90525;380;1450;Moura;sim
+263;Bateria Moura 80Ah AGM Start-Stop MA80CD;https://awrbaterias.com.br/produto/bateria-moura-agm-80ah/;Alta Performance,Automotiva;2559.00;2559.00;true;sim;2;90525;400;2500;Moura;sim
+262;Bateria Moura 105Ah AGM Start-Stop MA105QD;https://awrbaterias.com.br/produto/bateria-moura-agm-105/;Alta Performance,Automotiva;3229.00;3229.00;true;sim;1;90524;395;1700;Moura;sim
+261;Bateria Moura 12V 7Ah 12MVA-7 para Nobreak;https://awrbaterias.com.br/produto/bateria-moura-moto-12v-7ah/;Estacionária;138.00;138.00;true;sim;1;90768;415;2200;Moura;sim
+260;Bateria Moura 12V 9Ah 12MVA-9 para Nobreak;https://awrbaterias.com.br/produto/bateria-moura-12v-9ah-12mva9-vrla-agm/;Estacionária;180.00;180.00;true;sim;1;90769;410;2400;Moura;sim
+249;Bateria Excell 100Ah EXF100LE;https://awrbaterias.com.br/produto/bateria-excell-100ah/;Automotiva;639.00;639.00;true;sim;1;90598;395;2000;Excell;sim
+248;Bateria Excell 60Ah EXF60DPE;https://awrbaterias.com.br/produto/bateria-excell-free-60ah-exf60de/;Automotiva;369.00;369.00;true;sim;1;90593;393;2000;Excell;sim
+247;Bateria Excell 95Ah EXF95TPE;https://awrbaterias.com.br/produto/baterias-excell-free-95ah-exf95tpe/;Automotiva;599.00;599.00;true;sim;1;90598;395;2000;Excell;sim
+246;Bateria Excell 80Ah EXF80TCE;https://awrbaterias.com.br/produto/bateria-excell-free-80ah-12v-exf80tce/;Automotiva;569.00;569.00;true;sim;1;90593;395;2000;Excell;sim
+245;Bateria Excell 75Ah EXF75NE;https://awrbaterias.com.br/produto/bateria-excell-free-12v-75ah-exf75ne/;Automotiva;579.00;579.00;true;sim;1;280;395;2000;Excell;sim
+244;Bateria Excell 70Ah EXF70NE;https://awrbaterias.com.br/produto/bateria-excell-free-12v-70ah-exf70ne/;Automotiva;499.00;499.00;true;sim;1;90593;395;2000;Excell;sim
+243;Bateria Excell 95Ah EXF90MD;https://awrbaterias.com.br/produto/bateria-excell-95ah-2/;Automotiva;599.00;599.00;true;sim;2;90751;415;2350;Excell;sim
+242;Bateria Excell 50Ah EXF50JE;https://awrbaterias.com.br/produto/bateria-excell-free-50ah-exf50je/;Automotiva;459.00;459.00;true;sim;1;90593;390;2000;Excell;sim
+241;Bateria Excell 45Ah EXF45BE;https://awrbaterias.com.br/produto/bateria-excell-free-45ah-exf45be/;Automotiva;339.00;339.00;true;sim;1;90628;390;1980;Excell;sim
+240;Bateria Moura 70Ah AGM Start-Stop MA70LD;https://awrbaterias.com.br/produto/bateria-moura-agm-70-ah/;Alta Performance,Automotiva;2024.00;2024.00;true;sim;1;90524;400;2050;Moura;sim
+239;Bateria Moura 95Ah M95QD;https://awrbaterias.com.br/produto/bateria-moura-95qd/;Automotiva;985.00;985.00;true;sim;1;91199;400;2100;Moura;sim
+238;Bateria Excell 80Ah EXF80TCD;https://awrbaterias.com.br/produto/bateria-excell-free-80ah/;Automotiva;569.00;569.00;true;sim;1;90593;390;2000;Excell;sim
+237;Bateria Zetta 60Ah Z60D;https://awrbaterias.com.br/produto/bateria-zetta-60ah/;Automotiva;429.00;429.00;true;sim;1;91263;460;3000;Zetta;sim
+236;Bateria Moura 60Ah M60GD;https://awrbaterias.com.br/produto/bateria-moura-60ah-2/;Automotiva;499.00;499.00;true;sim;3;90519;425;2800;Moura;sim
+234;Bateria Excell 40Ah EXF40JD;https://awrbaterias.com.br/produto/bateria-excell-free-40ah/;Automotiva;409.00;409.00;true;sim;1;280;390;2000;Excell;sim
+233;Bateria Heliar Frota EFB 225Ah HEFB225TD;https://awrbaterias.com.br/produto/heliar-frota-hefb225td/;Automotiva;1949.00;1949.00;true;sim;1;256;440;2150;Heliar;sim
+222;Bateria Heliar Frota 180Ah HS180TE;https://awrbaterias.com.br/produto/bateria-heliar-180ah/;Automotiva;1400.00;1400.00;true;sim;1;255;355;2300;Heliar;sim
+221;Bateria Heliar 100Ah HS100LE;https://awrbaterias.com.br/produto/heliar-frota-hs100le/;Automotiva;899.00;899.00;true;sim;1;91218;420;1870;Heliar;sim
+220;Bateria Heliar Frota 100Ah H100LE;https://awrbaterias.com.br/produto/heliar-h100le/;Automotiva;899.00;899.00;true;sim;1;91218;440;2300;Heliar;sim
+219;Bateria Heliar 105Ah AGM Start-Stop HAGM105SD;https://awrbaterias.com.br/produto/heliar-agm-105ah-hagm105sd/;Alta Performance,Automotiva;2625.00;2625.00;true;sim;1;91213;440;2200;Heliar;sim
+218;Bateria Heliar 95Ah AGM Start-Stop HAGM95MD;https://awrbaterias.com.br/produto/heliar-agm-95-ah/;Alta Performance,Automotiva;2550.00;2550.00;true;sim;1;91213;400;2300;Heliar;sim
+217;Bateria Heliar 80Ah AGM Start-Stop HAGM80KD;https://awrbaterias.com.br/produto/heliar-agm-80ah/;Alta Performance,Automotiva;2379.00;2379.00;true;sim;1;91213;390;2100;Heliar;sim
+216;Bateria Heliar 70Ah AGM Start-Stop HAGM70PD;https://awrbaterias.com.br/produto/heliar-agm-ag-70pd-70ah/;Alta Performance,Automotiva;1890.00;1890.00;true;sim;1;91213;400;2650;Heliar;sim
+215;Bateria Heliar 60Ah AGM Start-Stop HAGM60HD;https://awrbaterias.com.br/produto/heliar-agm-60ah/;Alta Performance,Automotiva;1590.00;1590.00;true;sim;1;91214;435;2050;Heliar;sim
+214;Bateria Heliar 75Ah Super Free – Polo Direito;https://awrbaterias.com.br/produto/bateria-heliar-75ah-2/;Automotiva;759.00;759.00;true;sim;1;90597;430;2200;Heliar;sim
+213;Bateria Heliar 70Ah H70ND;https://awrbaterias.com.br/produto/bateria-heliar-70ah/;Automotiva;729.00;729.00;true;sim;1;90597;400;2500;Heliar;sim
+212;Bateria Heliar 60Ah HE60HD;https://awrbaterias.com.br/produto/bateria-heliar-60ah-h60hd/;Automotiva;510.00;510.00;true;sim;1;90597;415;2050;Heliar;sim
+209;Bateria Moura 60Ah EFB Start-Stop MF60AD;https://awrbaterias.com.br/produto/bateria-moura-efb-60ah/;Automotiva;699.00;699.00;true;sim;5;90518;450;2700;Moura;sim
+208;Bateria Heliar 60Ah EFB Start-Stop HEFB60HD;https://awrbaterias.com.br/produto/bateria-heliar-efb-60ah/;Automotiva;769.00;769.00;true;sim;1;91212;400;2500;Heliar;sim
+207;Bateria Heliar 95Ah H95MD;https://awrbaterias.com.br/produto/bateria-heliar-95ah/;Automotiva;879.00;879.00;true;sim;4;91211;410;3000;Heliar;sim
+206;Bateria Heliar 90Ah H90LE;https://awrbaterias.com.br/produto/bateria-heliar-90ah-hg90le/;Automotiva;879.00;879.00;true;sim;1;229;400;2300;Heliar;sim
+205;Bateria Heliar 75Ah H75LE;https://awrbaterias.com.br/produto/bateria-heliar-original-75ah-hg75le/;Automotiva;789.00;789.00;true;sim;1;228;400;2400;Heliar;sim
+204;Bateria Heliar 75Ah H75LD;https://awrbaterias.com.br/produto/bateria-heliar-75ah/;Automotiva;789.00;789.00;true;sim;3;90597;410;3000;Heliar;sim
+203;Bateria Heliar 70Ah H70NE;https://awrbaterias.com.br/produto/bateria-heliar-70ah-h70ne-original/;Automotiva;729.00;729.00;true;sim;1;90597;440;2800;Heliar;sim
+193;Bateria Heliar 60Ah HE60DE;https://awrbaterias.com.br/produto/heliar-60ah-he60de/;Automotiva;529.00;529.00;true;sim;1;90597;410;2000;Heliar;sim
+191;Bateria Heliar 60Ah HE60DD;https://awrbaterias.com.br/produto/bateria-heliar-60ah-he60dd/;Automotiva;510.00;510.00;true;sim;1;90597;410;2000;Heliar;sim
+190;Bateria Moura 220Ah M220PE para Caminhão;https://awrbaterias.com.br/produto/bateria-moura-220ah-12v-220pe/;Automotiva;1619.00;1619.00;true;sim;?;91209;450;2800;Moura;sim
+189;Bateria Moura 220Ah M220PD para Caminhão;https://awrbaterias.com.br/produto/bateria-moura-220ah/;Automotiva;1619.00;1619.00;true;sim;1;91209;430;2000;Moura;sim
+187;Bateria Moura 180Ah M180BE para Caminhão;https://awrbaterias.com.br/produto/bateria-moura-180ah-12v-180be/;Automotiva;1370.00;1370.00;true;sim;1;91209;425;1900;Moura;sim
+186;Bateria Moura 180Ah M180BD para Caminhão;https://awrbaterias.com.br/produto/bateria-moura-180ah/;Automotiva;1370.00;1370.00;true;sim;1;91209;435;1900;Moura;sim
+185;Bateria Heliar Frota 150Ah HFT150TD;https://awrbaterias.com.br/produto/bateria-hs-150-td/;Automotiva;1179.00;1179.00;true;sim;1;223;420;1800;Heliar;sim
+183;Bateria Moura 150Ah M150BD para Caminhão;https://awrbaterias.com.br/produto/bateria-moura-150ah/;Automotiva;1179.00;1179.00;true;sim;1;91209;420;2100;Moura;sim
+177;Bateria Moura 100Ah M100HE;https://awrbaterias.com.br/produto/bateria-moura-100ah/;Automotiva;969.00;969.00;true;sim;1;91199;400;1400;Moura;sim
+176;Bateria Moura 90Ah M90TE – Polo Esquerdo;https://awrbaterias.com.br/produto/bateria-moura-90ah-m90te/;Automotiva;959.00;959.00;true;sim;1;91199;400;1700;Moura;sim
+171;Bateria Heliar 90Ah HG90LD;https://awrbaterias.com.br/produto/bateria-heliar-90ah-h90ld/;Automotiva;879.00;879.00;true;sim;1;90742;380;1600;Heliar;sim
+170;Bateria Excell 95Ah EXF95TPD;https://awrbaterias.com.br/produto/bateria-excell-95ah/;Automotiva;599.00;599.00;true;sim;1;90598;400;1200;Excell;sim
+169;Bateria Moura 90Ah M90TD;https://awrbaterias.com.br/produto/bateria-moura-90ah/;Automotiva;975.00;975.00;true;sim;3;90596;430;1300;Moura;sim
+168;Bateria Moura 80Ah M80RD;https://awrbaterias.com.br/produto/bateria-moura-80ah/;Automotiva;955.00;955.00;true;sim;1;90595;380;2000;Moura;sim
+167;Bateria Moura 75Ah M75LD;https://awrbaterias.com.br/produto/bateria-moura-75ah/;Automotiva;779.00;779.00;true;sim;1;90519;390;2700;Moura;sim
+166;Bateria Moura 78Ah M78LE – Polo Esquerdo;https://awrbaterias.com.br/produto/bateria-moura-78ah-m78le/;Automotiva;779.00;779.00;true;sim;1;90519;400;1800;Moura;sim
+165;Bateria Moura 70Ah M70KD – Polo Direito;https://awrbaterias.com.br/produto/bateria-moura-70ah-m70kd/;Automotiva;759.00;759.00;true;sim;1;90519;400;2200;Moura;sim
+164;Bateria Moura 70Ah M70KE – Polo Esquerdo;https://awrbaterias.com.br/produto/bateria-moura-70ah-12v-m70ke/;Automotiva;759.00;759.00;true;sim;1;90519;430;1500;Moura;sim
+163;Bateria Moura 40Ah M40SR;https://awrbaterias.com.br/produto/bateria-moura-40ah-m40sr/;Automotiva;459.00;459.00;true;sim;1;90519;430;1800;Moura;sim
+162;Bateria Moura 40Ah M40SD;https://awrbaterias.com.br/produto/moura-40ah-m40sd/;Automotiva;490.00;490.00;true;sim;4;91199;400;2600;Moura;sim
+161;Bateria Moura 50Ah M50JE – Polo Esquerdo;https://awrbaterias.com.br/produto/bateria-moura-50ah-12v-m50je/;Automotiva;529.00;529.00;true;sim;1;90519;370;1450;Moura;sim
+160;Bateria Moura 50Ah M50ED;https://awrbaterias.com.br/produto/bateria-moura-50ah-2/;Automotiva;469.00;469.00;true;sim;1;90519;390;1500;Moura;sim
+159;Bateria Moura 48Ah M48FE;https://awrbaterias.com.br/produto/bateria-moura-48ah-m48fe/;Automotiva;409.00;409.00;true;sim;4;90519;390;3500;Moura;sim
+157;Bateria Moura 60Ah M60GE;https://awrbaterias.com.br/produto/bateria-moura-60ah-m60ge/;Automotiva;499.00;499.00;true;sim;1;90519;410;830;Moura;sim
+156;Bateria Moura 60Ah M60AX;https://awrbaterias.com.br/produto/bateria-moura-60ah-m60ax/;Automotiva;515.00;515.00;true;sim;1;90594;405;2250;Moura;sim
+155;Bateria Moura 60Ah M60AD;https://awrbaterias.com.br/produto/bateria-moura-60ah/;Automotiva;499.00;499.00;true;sim;1;90519;410;1750;Moura;sim
+154;Bateria Excell 50Ah EXF50JD;https://awrbaterias.com.br/produto/bateria-excell-50ah/;Automotiva;459.00;459.00;true;sim;1;90593;390;1700;Excell;sim
+151;Bateria Heliar 50Ah H50JD;https://awrbaterias.com.br/produto/bateria-heliar-50ah/;Automotiva;565.00;565.00;true;sim;1;90592;420;1850;Heliar;sim
+149;Bateria Estacionária Freedom DF4100 240Ah;https://awrbaterias.com.br/produto/bateria-estacionaria-freedom-df4100/;Estacionária;1599.00;1599.00;true;sim;1;91208;440;1900;Freedom;sim
+148;Bateria Estacionária Freedom DF3000 185Ah;https://awrbaterias.com.br/produto/bateria-estacionaria-freedom-df3000/;Estacionária;1219.00;1219.00;true;sim;5;91207;415;2650;Freedom;sim
+147;Bateria Estacionária Freedom DF2500 165Ah;https://awrbaterias.com.br/produto/bateria-estacionaria-freedom-df2500/;Estacionária;1130.00;1130.00;true;sim;4;91206;415;2500;Freedom;sim
+146;Bateria Estacionária Freedom DF2000 115Ah;https://awrbaterias.com.br/produto/bateria-estacionaria-freedom-df2000/;Estacionária;819.00;819.00;true;sim;1;91205;445;1800;Freedom;sim
+145;Bateria Estacionária Freedom DF1500 93Ah;https://awrbaterias.com.br/produto/bateria-estacionaria-freedom-df1500/;Estacionária;799.00;799.00;true;sim;1;91204;405;?;Freedom;sim
+144;Bateria Estacionária Freedom DF1000 70Ah;https://awrbaterias.com.br/produto/bateria-estacionaria-freedom-df1000/;Estacionária;459.00;459.00;true;sim;1;91201;450;1900;Freedom;sim
+143;Bateria Estacionária Freedom DF700 50Ah;https://awrbaterias.com.br/produto/bateria-estacionaria-freedom-df700/;Estacionária;409.00;409.00;true;sim;1;91200;410;750;Freedom;sim
+142;Bateria Heliar 48Ah HE48BD;https://awrbaterias.com.br/produto/bateria-heliar-48ah/;Automotiva;440.00;440.00;true;sim;1;90538;420;2290;Heliar;sim
+140;Bateria Moura 48Ah M48BD;https://awrbaterias.com.br/produto/bateria-moura-48ah/;Automotiva;409.00;409.00;true;sim;1;90519;390;1440;Moura;sim

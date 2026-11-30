@@ -1,0 +1,25 @@
+# Integrações — inventário testado
+
+Última atualização: 30/11/2026 (primeira missão do Didier). Nada de chave, token ou senha neste arquivo.
+
+| Fonte | Status em 30/11/2026 | Erro exato / observação | O que o William precisa fazer |
+|---|---|---|---|
+| Repositório admwillfarias-source/123 | ✅ funciona | clone já presente; push com `git -c push.negotiate=true push origin HEAD:main` confirmado (46901f1, c4ec087). Ferramenta add_repo não estava disponível nesta execução (não fez falta) | — |
+| Supermetrics – Google Ads (AW) | ⚠️ autenticado, consulta bloqueada | Vê as 3 contas (677-503-9228, 599-138-1424, 704-528-9029); nenhuma conta separada da estacionária. `[TRIAL_EXPIRED] Your free trial on team Team adm.willfarias has expired on 2026-10-21 (ID: 2014364)... Your free daily AI chat queries reset in 13 hours.` (suporte ffd7e6896fbc7b27) | Assinar plano Supermetrics **ou** conectar Google Ads no Windsor.ai |
+| Supermetrics – Search Console (GW) | ⚠️ autenticado, consulta bloqueada | 15 propriedades: https://awrbaterias.com.br/ (sem sc-domain), sc-domain:awrbateriaestacionaria.com.br, Canoas, Caxias, Gravataí, Alvorada, bateriasportoalegre.com.br e 7 sites *.lovable.app. Mesmo erro TRIAL_EXPIRED / cota diária (suporte 340d6012fcdd0062) | Idem |
+| Supermetrics – GA4 (GAWA) | ⚠️ propriedade errada | A propriedade 276076379 **não aparece**; a única do site é 552221219 ("http://awrbaterias.com.br/") | Confirmar qual propriedade é a G-FJ1MK5SLS5; se for 276076379, dar acesso de leitor a adm.willfarias@gmail.com |
+| Supermetrics – Google Business Profile | ⚠️ autenticado, sem cota | Conta awrbateriasazenha@gmail.com, 7 perfis: Petrópolis, "Moura e Heliar", NH, São Leopoldo, "AWR Baterias", Canoas, Gravataí. Não achei Caxias nem Medianeira pelos nomes | Confirmar se Caxias e Medianeira têm perfil |
+| Supermetrics – Merchant Center | ⚠️ autenticado, sem cota | Conta 550962263 | — (depende do plano) |
+| Supermetrics – PageSpeed (PSI) | ❌ | NOT_AUTHENTICATED | Fazer login pelo link de renovação do Supermetrics |
+| PageSpeed API via WebFetch | ❌ | `PROVENANCE_REQUIRED … The permission request for this URL was not answered in time` | Liberar googleapis.com no WebFetch, ou usar PSI do Supermetrics |
+| Windsor.ai | ✅ só Instagram | Conectado apenas o Instagram (17841407110783693). Google Ads, Search Console, GA4, GMB e Merchant **não conectados** | Conectar Google Ads, Search Console e GA4 no Windsor (alternativa grátis ao Supermetrics) |
+| WooCommerce Store API (site A e B) via WebFetch | ✅ voltou em 30/11 | Leu 203 produtos (A) e 34 (B) com preço, estoque e imagem, depois de ~4 semanas bloqueada | — |
+| Sites A e B via WebFetch | ✅ parcial | /carrinho/ e /finalizar-compra/ = client_error (o carrinho real é /cart/). WebFetch remove scripts: schema/GTM não verificáveis assim | — |
+| Shell → sites | ❌ | CONNECT 403 (allowlist) | — (usar WebFetch) |
+| WebSearch | ✅ | modo "standard" não serve para busca local do Brasil (índice dos EUA); usar "extended" | — |
+| Planilha "Inventário SEO" (Claude Docs/Sheets) | ✅ | leitura e escrita na aba "Ordens do Didier" (rev. 43→44 em 30/11) | — |
+| Tarefas agendadas – list_triggers | ✅ | 29 tarefas lidas | — |
+| Tarefas agendadas – update_trigger / fire_trigger em execução agendada | ❌ | `this call was not run, and nothing was changed. In a scheduled task's run, a call that creates, changes or deletes a scheduled task needs the user's approval. That approval is asked for only in a turn that answers a recent message from the user` | Consequência: o Didier **não consegue** mudar prompt, horário, pausar ou acionar agentes sozinho. Ou o William aplica as mudanças, ou responde nesta conversa autorizando |
+
+## Observação sobre cota
+O Didier antigo (trig_01DAANGChr6xd2qPdEBocdpL) ainda está ativo e roda no mesmo minuto que este; Vigia, Placar e Aplicador rodam antes (7h47–7h58). Todos disputam a mesma cota diária grátis do Supermetrics — em 30/11 ela já estava esgotada antes da primeira consulta do Didier.

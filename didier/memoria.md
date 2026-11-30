@@ -1,0 +1,37 @@
+# Memória do Didier — o que aprendi
+
+Criada em 30/11/2026. Só fatos com fonte e data. Atualizar sempre que houver número novo.
+
+## Medição e dados
+- (30/11) O Supermetrics da equipe está em plano grátis vencido (TRIAL_EXPIRED desde 21/10/2026) com cota diária compartilhada por todos os agentes; em 30/11 a cota acabou antes das 8h53. Sem Ads, Search Console, GA4, GBP e Merchant nesse dia.
+- (30/11) GA4 visível no Supermetrics é a propriedade 552221219, não a 276076379 do prompt.
+- (30/11) Business Profile conectado pela conta awrbateriasazenha@gmail.com: 7 perfis (Petrópolis, "Moura e Heliar", NH, São Leopoldo, "AWR Baterias", Canoas, Gravataí). Merchant Center 550962263.
+- (30/11) Windsor.ai só tem Instagram conectado.
+- (30/11) A Store API do WooCommerce voltou a responder via WebFetch (A: 203 produtos; B: 34). O shell não alcança os sites (CONNECT 403).
+- (30/11) Em execução agendada, update_trigger e fire_trigger são recusados (precisam de aprovação do William numa conversa ao vivo). O Didier não consegue ajustar agentes sozinho: prepara o texto e pede.
+- (30/11) WebSearch "standard" não serve para busca local no Brasil; usar "extended".
+
+## Orgânico / SEO
+- Última medição do Search Console (≈08–14/10/2026): 1.046 cliques/7 dias, 130.385 impressões, CTR 0,8%, posição 7,85 → ~149 cliques/dia, ~30% da meta de 500.
+- Produtos com mais impressão ficam em posição 7–9 com CTR 0,2–0,9% (06–19/11): o gargalo é CTR (title/meta), não só posição.
+- Rotas /baterias-para/ somam ~603 cliques e ~61 mil impressões em 28 dias (31/10–27/11), CTR ~1% (D-026).
+- Páginas de cidade convertem 24% das visualizações (28d) — melhor taxa entre os tipos grandes (registrado na D-013).
+- Páginas do blog/veículo com 7–10 mil impressões em 14 dias e CTR 0,07–0,22% (BYD Dolphin Mini, BYD Seal, garantia Moura, chupeta) — titles corrigidos no tema 6.15.0 em 27/11; medir em dezembro.
+- (30/11) O protótipo awr-connect-boost.lovable.app ranqueia acima do site oficial em "bateria novo hamburgo" e "troca de bateria a domicílio porto alegre" (1º) e "bateria são leopoldo" (3º).
+- (30/11) A AWR lidera POA e buscas com "entrega", mas está ~4º em Canoas, ~3º em Gravataí, ~5º em São Leopoldo; ausente em "heliar 60ah preço"; só a home em "bateria moto porto alegre".
+- (30/11) Domínio awrbateriaestacionaria.com.br não apareceu em nenhuma de 9 buscas nacionais de estacionária; as páginas de estacionária do site A e do awrbateriascanoas.com.br aparecem no lugar.
+
+## Concorrência
+- Regionais fortes: Sul Battery (Canoas; declara 5,0 e 1.500+ avaliações; "troca energizada"), Baterias Porto (Heliar Service, muita cauda longa), Maxsul (preço na loja x entregue, 4,8/158), Legal Baterias (página de moto). Atacadão das Baterias e Casa das Baterias Passos em Gravataí; Rigobat em São Leopoldo.
+- Nacionais estacionária: Atacadão de Baterias, Minha Casa Solar, Reis Baterias, Energy Shop, Neosolar, ML/Amazon. Captam com preço público, checkout, frete por CEP e ficha técnica; quase ninguém trabalha telefone (diferencial possível da AWR).
+- Diferenciais da AWR que os concorrentes não têm: 35 min (estimativa), 6 lojas, domingo, 1.935+ avaliações 4,9. DF1000 a R$ 459 com troca x R$ 524,90 na Reis (sem dizer se é com troca).
+
+## Processo de compra
+- (30/11) Carrinho /cart/ em inglês e sem explicar que o pedido fecha no WhatsApp e se paga na entrega; botões "Comprar" da /loja/ sem destino visível.
+- (30/11) Produtos do site B só têm "Adicionar ao carrinho", sem WhatsApp/telefone, embora ligação seja a conversão principal da Operação B.
+
+## Instagram
+- 02–29/11: 7.442 seguidores, +21; alcance somado 4.729, sendo 4.346 em 17–18/11; 60 interações; 0 toques em links do perfil. Fora do pico, o Instagram não gera contato mensurável.
+
+## Ainda não sei (sem dados)
+- Palavras que vendem x que só trazem visita; campanhas que dão lucro x desperdiçam; cidades e marcas que mais convertem; custo por contato. Tudo depende do item 2 do backlog (dados).

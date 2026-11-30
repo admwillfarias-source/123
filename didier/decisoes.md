@@ -1,0 +1,17 @@
+# Decisões do Didier — histórico
+
+Formato: data · o que foi feito/decidido · por quê · como medir · resultado.
+
+## 30/11/2026 — primeira missão (diagnóstico)
+- **Criada a memória** (memoria.md, decisoes.md, oportunidades.md, painel.md, integracoes.md) e o diagnóstico completo em diagnostico/2026-11-30/.
+- **PROTOCOLO DIDIER no Placar da meta: NÃO aplicado.** Backup do prompt salvo (backups/2026-11-30-placar-da-meta.txt, commit c4ec087, 3.739 caracteres). Novo texto pronto (4.148 caracteres = antigo + bloco) em diagnostico/2026-11-30/novo_placar.txt. O update_trigger foi recusado: em execução agendada, mudar tarefa exige aprovação do William numa conversa ao vivo. O prompt do Placar ficou intacto. **Não tentar de novo em execução agendada**; pedir ao William.
+- **Não acionei nenhum agente** (fire_trigger cai na mesma regra) e não pausei nenhum.
+- **6 ordens novas** na aba "Ordens do Didier" (D-029 a D-034), sem repetir ordens já feitas (D-009, D-012, D-014, D-015, D-017–D-021, D-023 estavam concluídas):
+  - D-029 carrinho em português + aviso de WhatsApp/pagamento na entrega (Bethina). Medir: cliques em WhatsApp a partir de /cart/ e pedidos no site x contatos.
+  - D-030 tel: com +55 e Ligar de Canoas para a loja certa (Bethina). Medir: cliques em telefone por página.
+  - D-031 "Instalação Grátis" x taxa de R$ 25 (Bethina).
+  - D-032 sample-page/sitemap/menu do site B (Arthur).
+  - D-033 horário e tel: do site B (Arthur). Medir: ligações do site B.
+  - D-034 separação das páginas de estacionária entre domínios — precisa do William.
+- **Achado crítico:** o Didier antigo (trig_01DAANGChr6xd2qPdEBocdpL) continua ativo, no mesmo horário deste. Pedido ao William para desativar.
+- Não recomendado: gateway de pagamento (regra do negócio); negativar concorrentes (regra do Ads).

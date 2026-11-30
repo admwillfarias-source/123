@@ -1,0 +1,32 @@
+# Painel — indicadores das duas operações
+
+**Vendas reais não chegam a nenhum sistema conectado.** Contatos (WhatsApp, ligação, pedido no site) não são vendas e o Didier não converte um no outro. Referência informada pelo William: ~30 baterias/dia (out/2026).
+
+## Atualização de 30/11/2026
+
+### Operação A — awrbaterias.com.br (regional)
+| Indicador | Valor | Período | Fonte |
+|---|---|---|---|
+| Pedidos/contatos por dia | não disponível | — | Supermetrics bloqueado (cota/TRIAL_EXPIRED) |
+| Por loja / por cidade | não disponível | — | idem |
+| Cliques no WhatsApp / ligações | não disponível | — | GA4 sem a propriedade certa; Ads bloqueado |
+| Gasto Google Ads (ontem / mês x teto R$ 6.000) | não disponível | — | Supermetrics bloqueado |
+| Cliques orgânicos | não disponível hoje. Última referência: 1.046 cliques/7 dias (~149/dia) | ~08–14/10/2026 | saude/historico.json (Search Console) |
+| Impressões orgânicas | 130.385 / 7 dias (última referência) | ~08–14/10/2026 | idem |
+| CTR / posição média | 0,8% / 7,85 (última referência) | ~08–14/10/2026 | idem |
+| Meta orgânica (>500 cliques/dia) | ~30% da meta na última medição | out/2026 | cálculo sobre a referência acima |
+| Catálogo | 203 produtos publicados; 0 sem preço, 0 sem estoque, 0 sem imagem; 110 com imagem repetida (31 arquivos); 30 nomes sem amperagem; 6 descrições <300 caracteres | 30/11/2026 | Store API |
+| Categorias | Automotiva 120, Moto 44, Estacionária 31, Alta Performance 16, Náutica 3, Cadeira de rodas 2 | 30/11/2026 | Store API |
+| Participação das marcas (nº de produtos) | Moura 83, Heliar 39, Excell 27, Motobatt 25, Zetta 8, Freedom 8, eCON 5, Global 4, Eletran 2 | 30/11/2026 | Store API |
+| Produtos mais procurados (impressões) | Zetta 180Ah Z180D, Heliar 60Ah HE60DD, Moura 60Ah M60AD, Moura EFB 60Ah, Moura EFB 72Ah (dados de 06–19/11) | 06–19/11/2026 | catalogo/relatorio_2026-11-20.md |
+| Instagram @awrbaterias | 7.442 seguidores; +21 no período; alcance diário somado 4.729 (4.346 só em 17–18/11); 60 interações; **0 toques em links do perfil** | 02–29/11/2026 | Windsor.ai |
+
+### Operação B — awrbateriaestacionaria.com.br (nacional)
+| Indicador | Valor | Período | Fonte |
+|---|---|---|---|
+| Leads / ligações / orçamentos | não disponível | — | sem fonte de conversões conectada |
+| Leads por estado e segmento | não disponível | — | idem |
+| Tráfego orgânico / palavras posicionadas | não disponível | — | Search Console (sc-domain) bloqueado por cota |
+| Presença em buscas | **0 de 9 buscas nacionais** de estacionária mostraram o domínio B; aparecem no lugar páginas de estacionária do site A e do awrbateriascanoas.com.br | 30/11/2026 | WebSearch (radar do Didier) |
+| Catálogo | 34 produtos, preços iguais ao site A; 27 com descrição <300 caracteres (3 vazias); 11 sem amperagem no nome | 30/11/2026 | Store API |
+| Oportunidades B2B | Frotas e empresas: lista semanal de 20 empresas (último: marinas/náutica, 25/11) | 25/11/2026 | frotas/ |
