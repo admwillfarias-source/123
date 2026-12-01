@@ -23,3 +23,8 @@
 
 ## Observação sobre cota
 O Didier antigo (trig_01DAANGChr6xd2qPdEBocdpL) ainda está ativo e roda no mesmo minuto que este; Vigia, Placar e Aplicador rodam antes (7h47–7h58). Todos disputam a mesma cota diária grátis do Supermetrics — em 30/11 ela já estava esgotada antes da primeira consulta do Didier.
+
+## 01/12/2026
+| Supermetrics – Google Ads (AW) | ❌ | `[TRIAL_EXPIRED] ... expired on 2026-10-21 (ID: 2014364)` — suporte 67695756abe2d9ae. Nota da ferramenta: se o plano foi comprado, reconectar o Supermetrics no Claude com o e-mail/time que pagou | Assinar ou reconectar |
+| Windsor.ai | ✅ só Instagram | get_connectors: só instagram (17841407110783693) | Conectar Google Ads, Search Console, GA4 |
+| update_trigger (pausar Didier antigo) | ❌ | `Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Destructive or Unwanted Actions]` | William desativa trig_01DAANGChr6xd2qPdEBocdpL |

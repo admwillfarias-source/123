@@ -30,3 +30,12 @@
 | Presença em buscas | **0 de 9 buscas nacionais** de estacionária mostraram o domínio B; aparecem no lugar páginas de estacionária do site A e do awrbateriascanoas.com.br | 30/11/2026 | WebSearch (radar do Didier) |
 | Catálogo | 34 produtos, preços iguais ao site A; 27 com descrição <300 caracteres (3 vazias); 11 sem amperagem no nome | 30/11/2026 | Store API |
 | Oportunidades B2B | Frotas e empresas: lista semanal de 20 empresas (último: marinas/náutica, 25/11) | 25/11/2026 | frotas/ |
+
+## Atualização de 01/12/2026 (fechamento de novembro)
+Ads (gasto ontem / novembro x teto R$ 6.000), cliques orgânicos, posição, contatos por cidade/marca, Merchant: **não disponível** (Supermetrics TRIAL_EXPIRED; Windsor só Instagram). Última referência orgânica segue ~149 cliques/dia (out/2026).
+| Indicador | Valor | Período | Fonte |
+|---|---|---|---|
+| Posts no Instagram | 2 em novembro (ambos 02/11); 0 de 03/11 a 01/12 | nov/2026 | Windsor |
+| Posts outubro | 19 (alcance 57–310 por post) | 07–31/10/2026 | Windsor |
+| Catálogo A | 203 publicados; 110 com imagem repetida; 30 sem amperagem | 27–30/11 | Catálogo e preços / Store API |
+| Operação B | sem dados de leads/ligações; domínio fora de 9/9 buscas nacionais | 30/11 | WebSearch |
