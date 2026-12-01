@@ -989,6 +989,132 @@
     "meta_biblioteca": "não tentado (falhou nas duas rodadas anteriores)",
     "google_organico": "WebSearch não mostra anúncios pagos. Orgânico: AWR e domínios próprios dominam 'entrega e instalação POA', 'Gravataí', 'estacionária'; Legal Baterias aparece em 'entrega e instalação POA'; Sul Battery, Tecnobat, Júpiter em 'Canoas 40 min'"
    }
+  },
+  {
+   "data": "2026-12-01",
+   "observacao": "Quarta coleta SEM DADOS NOVOS. Todas as leituras de página (WebFetch via agentes) falharam com PROVENANCE_REQUIRED, inclusive o site da AWR e as bibliotecas de anúncios. WebSearch só devolve títulos e links (sem preços nem anúncios pagos). Nenhum preço desta data foi registrado; comparar a próxima coleta com 2026-11-15.",
+   "awr": {
+    "site": "https://awrbaterias.com.br/",
+    "lido": false,
+    "motivo": "não foi possível ler: WebFetch PROVENANCE_REQUIRED (pedido de permissão de leitura não respondido a tempo em execução agendada)",
+    "precos": [],
+    "achados_busca": [
+     "awrbateriascanoas.com.br/produto/bateria-moura-m60gd-60ah-entrega-e-instalacao-gratis/ aparece na busca por 'Moura M60GD base de troca Porto Alegre' (domínio aparentemente da AWR; não confirmado)",
+     "awrbaterias.com.br/blog/quanto-custa-uma-bateria-moura/ indexado com título 'Quanto custa uma bateria Moura em 2026'"
+    ]
+   },
+   "concorrentes": [
+    {
+     "nome": "Reche Baterias",
+     "site": "https://rechebaterias.com.br/",
+     "lido": false,
+     "motivo": "não foi possível ler: WebFetch PROVENANCE_REQUIRED (pedido de permissão de leitura não respondido a tempo em execução agendada)"
+    },
+    {
+     "nome": "Baterias Legal",
+     "site": "https://bateriaslegal.com.br/",
+     "lido": false,
+     "motivo": "não foi possível ler: WebFetch PROVENANCE_REQUIRED (pedido de permissão de leitura não respondido a tempo em execução agendada)"
+    },
+    {
+     "nome": "Sul Battery / Baterias Canoas",
+     "site": "https://www.bateriascanoas.com.br/",
+     "lido": false,
+     "motivo": "não foi possível ler: WebFetch PROVENANCE_REQUIRED (pedido de permissão de leitura não respondido a tempo em execução agendada)"
+    },
+    {
+     "nome": "Moura Fácil",
+     "site": "https://mourafacil.moura.com.br/veiculos",
+     "lido": false,
+     "motivo": "não foi possível ler: WebFetch PROVENANCE_REQUIRED (pedido de permissão de leitura não respondido a tempo em execução agendada)"
+    },
+    {
+     "nome": "Tecnobat (Canoas)",
+     "site": "https://tecnobatbaterias.com.br/",
+     "lido": false,
+     "motivo": "não foi possível ler: WebFetch PROVENANCE_REQUIRED (pedido de permissão de leitura não respondido a tempo em execução agendada)"
+    },
+    {
+     "nome": "Auto Baterias Júpiter (Canoas)",
+     "site": "https://autobateriasjupiter.com.br/",
+     "lido": false,
+     "motivo": "não foi possível ler: WebFetch PROVENANCE_REQUIRED (pedido de permissão de leitura não respondido a tempo em execução agendada)"
+    },
+    {
+     "nome": "Baterias Porto",
+     "site": "https://portobat.com.br/",
+     "lido": false,
+     "motivo": "não foi possível ler: WebFetch PROVENANCE_REQUIRED (pedido de permissão de leitura não respondido a tempo em execução agendada)"
+    },
+    {
+     "nome": "Freeway Baterias RS",
+     "site": "https://www.freewaybateriasrs.com.br/",
+     "lido": false,
+     "motivo": "não foi possível ler: WebFetch PROVENANCE_REQUIRED (pedido de permissão de leitura não respondido a tempo em execução agendada)"
+    },
+    {
+     "nome": "Jajá Baterias",
+     "site": "https://www.jajabaterias.com.br/",
+     "lido": false,
+     "motivo": "não foi possível ler: WebFetch PROVENANCE_REQUIRED (pedido de permissão de leitura não respondido a tempo em execução agendada)"
+    },
+    {
+     "nome": "Baterias Freitas",
+     "site": "https://bateriasfreitas.com.br/",
+     "lido": false,
+     "motivo": "não foi possível ler: WebFetch PROVENANCE_REQUIRED (pedido de permissão de leitura não respondido a tempo em execução agendada)"
+    },
+    {
+     "nome": "Duran Baterias",
+     "site": "https://www.duranbaterias.com.br/",
+     "lido": false,
+     "motivo": "não foi possível ler: WebFetch PROVENANCE_REQUIRED (pedido de permissão de leitura não respondido a tempo em execução agendada)"
+    },
+    {
+     "nome": "Baterias Fernando Susin",
+     "site": "https://bateriasfernandosusin.com.br/",
+     "lido": false,
+     "motivo": "não foi possível ler: WebFetch PROVENANCE_REQUIRED (pedido de permissão de leitura não respondido a tempo em execução agendada)"
+    },
+    {
+     "nome": "Central de Baterias",
+     "site": "https://centralbaterias.com.br/",
+     "lido": false,
+     "motivo": "não foi possível ler: WebFetch PROVENANCE_REQUIRED (pedido de permissão de leitura não respondido a tempo em execução agendada)"
+    },
+    {
+     "nome": "Forte Baterias Sertório",
+     "site": "https://www.fortebateriassertorio.com.br/",
+     "lido": false,
+     "motivo": "não foi possível ler: WebFetch PROVENANCE_REQUIRED (pedido de permissão de leitura não respondido a tempo em execução agendada)"
+    },
+    {
+     "nome": "Heliar Express",
+     "lido": false,
+     "motivo": "não tentado nesta execução (leitura bloqueada para todos os sites)"
+    },
+    {
+     "nome": "Mercado Livre",
+     "lido": false,
+     "motivo": "não tentado nesta execução (leitura bloqueada para todos os sites)"
+    },
+    {
+     "nome": "Carrefour",
+     "lido": false,
+     "motivo": "não tentado nesta execução (leitura bloqueada para todos os sites)"
+    },
+    {
+     "nome": "Magazine Luiza",
+     "lido": false,
+     "motivo": "não tentado nesta execução (leitura bloqueada para todos os sites)"
+    }
+   ],
+   "concorrentes_novos_vistos": [],
+   "anuncios": {
+    "google_transparencia": "não foi possível ler: WebFetch PROVENANCE_REQUIRED (pedido de permissão de leitura não respondido a tempo em execução agendada)",
+    "meta_biblioteca": "não foi possível ler: WebFetch PROVENANCE_REQUIRED (pedido de permissão de leitura não respondido a tempo em execução agendada)",
+    "google_organico": "WebSearch não mostra anúncios pagos; buscas genéricas ('bateria automotiva Porto Alegre', 'bateria de carro entrega Porto Alegre', 'bateria Canoas', 'bateria Gravataí', 'bateria estacionária Porto Alegre') trouxeram só diretórios e marketplaces (Loja do Mecânico, Listamais, Mercado Livre, Magalu, Porto Seguro Centro Automotivo); nenhuma loja local nem a AWR no modo padrão"
+   }
   }
  ]
 }
