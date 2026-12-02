@@ -28,3 +28,8 @@ O Didier antigo (trig_01DAANGChr6xd2qPdEBocdpL) ainda está ativo e roda no mesm
 | Supermetrics – Google Ads (AW) | ❌ | `[TRIAL_EXPIRED] ... expired on 2026-10-21 (ID: 2014364)` — suporte 67695756abe2d9ae. Nota da ferramenta: se o plano foi comprado, reconectar o Supermetrics no Claude com o e-mail/time que pagou | Assinar ou reconectar |
 | Windsor.ai | ✅ só Instagram | get_connectors: só instagram (17841407110783693) | Conectar Google Ads, Search Console, GA4 |
 | update_trigger (pausar Didier antigo) | ❌ | `Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Destructive or Unwanted Actions]` | William desativa trig_01DAANGChr6xd2qPdEBocdpL |
+
+## 02/12/2026
+| Supermetrics – Google Ads (AW) | ❌ | `[TRIAL_EXPIRED] ... expired on 2026-10-21 (ID: 2014364)` — suporte b940d999a447652d | Assinar ou reconectar |
+| Windsor.ai – Instagram | ✅ | 0 posts em 7 dias | — |
+| Tarefas no Mac (Bethina, Arthur, João Cidades) | ❌ | enabled=false, suspension_reason device_absent (01/12) | Abrir o Claude no Mac e reativar as tarefas |

@@ -39,3 +39,7 @@ Criada em 30/11/2026. Só fatos com fonte e data. Atualizar sempre que houver n�
 ## 01/12/2026
 - Instagram: 21 posts de 07/10 a 02/11 (alcance 57–310 por post; melhores: carrossel 14/10 = 310, reels 13/10 = 258, imagens 09/10 e 27/10 ≈ 260). **Nenhum post de 03/11 a 01/12**, embora a tarefa de postagem dispare 3x/dia. Fonte: Windsor.
 - Carrossel e reels alcançam ~3x uma imagem comum (310/258 x mediana ~90).
+
+## 02/12/2026
+- Orgânico do site A em alta: ~351 cliques/dia na semana até 01/12 (+14% semana a semana), contra ~149/dia em out/2026. A referência antiga do painel ficou desatualizada. Posição média piorou um pouco (6,59 → 6,89) enquanto impressões subiram 12%: o crescimento vem de mais consultas aparecendo, não de melhor ranking.
+- A home perdeu 29% dos cliques na semana (42 → 30) com impressões estáveis: tráfego está migrando para páginas internas (cidade/produto/rotas), não é sinal de penalização.

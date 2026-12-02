@@ -39,3 +39,15 @@ Ads (gasto ontem / novembro x teto R$ 6.000), cliques orgânicos, posição, con
 | Posts outubro | 19 (alcance 57–310 por post) | 07–31/10/2026 | Windsor |
 | Catálogo A | 203 publicados; 110 com imagem repetida; 30 sem amperagem | 27–30/11 | Catálogo e preços / Store API |
 | Operação B | sem dados de leads/ligações; domínio fora de 9/9 buscas nacionais | 30/11 | WebSearch |
+
+## Atualização de 02/12/2026
+| Indicador | Valor | Período | Fonte |
+|---|---|---|---|
+| Cliques orgânicos A | 2.459 (~351/dia), +14,1% x 2.155 | 7 dias até ~01/12 x 7 anteriores | Saúde do site (Supermetrics GW, cota diária) |
+| Impressões orgânicas A | 347.353, +12,2% x 309.617 | idem | idem |
+| CTR / posição média A | 0,71% / 6,89 (antes 0,70% / 6,59) | idem | idem |
+| Cliques da home | 30 x 42 (−29%) | idem | idem |
+| Meta 500 cliques/dia | 70% | idem | cálculo |
+| Google Ads (gasto ontem / mês x teto) | não disponível | — | Supermetrics TRIAL_EXPIRED |
+| Posts Instagram | 0 | 7 dias até 02/12 | Windsor |
+| Vendas reais | não chegam a nenhum sistema conectado | — | — |

@@ -21,3 +21,8 @@ Formato: data · o que foi feito/decidido · por quê · como medir · resultado
 - Não acionei nem ajustei nenhum agente (mesma restrição de 30/11). PROTOCOLO DIDIER segue sem aplicação em nenhum agente.
 - **Achado:** Postagem no Instagram dispara 3x/dia, mas a última publicação na conta é de **02/11/2026** (Windsor, 60 dias: 21 posts entre 07/10 e 02/11, nenhum depois). ~29 dias sem post. instagram/log.json parado em 07/10. Medir: posts/semana no Windsor.
 - Supermetrics: TRIAL_EXPIRED de novo (suporte 67695756abe2d9ae). Sem gasto do Ads, sem Search Console: relatório mensal sai sem números de Ads/orgânico.
+
+## 02/12/2026 — rotina diária
+- Não tentei update_trigger/fire_trigger (bloqueados em execução agendada; decisão de 01/12 mantida).
+- Registrado: Bethina, Arthur e João Cidades suspensos por device_absent desde 01/12 → ordens D-029 a D-034 sem executor até o Mac voltar. Não criei ordens novas na planilha (ninguém para executar).
+- Atualizei a referência orgânica do painel (~351 cliques/dia). Medir: Saúde do site da próxima quarta.
