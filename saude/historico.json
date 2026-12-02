@@ -313,6 +313,58 @@
         "status": "nao_medido",
         "motivo": "Supermetrics GW: TRIAL_EXPIRED (teste expirou em 2026-10-21); cota diária gratuita esgotada, reinicia em ~14 h"
       }
+    },
+    {
+      "data": "2026-12-02",
+      "core_web_vitals": {
+        "status": "nao_medido",
+        "motivo": "Supermetrics PSI: NOT_AUTHENTICATED; WebFetch API PageSpeed: PROVENANCE_REQUIRED (permissão de URL não respondida a tempo)",
+        "medicoes": []
+      },
+      "funcional": {
+        "status": "nao_verificado",
+        "motivo": "WebFetch das 4 páginas de teste e do site secundário: PROVENANCE_REQUIRED (1 nova tentativa na home também falhou); consulta de tags via Search Console bloqueada por TRIAL_EXPIRED"
+      },
+      "search_console_7d": {
+        "cliques": 2459,
+        "cliques_7d_anteriores": 2155,
+        "impressoes": 347353,
+        "impressoes_7d_anteriores": 309617,
+        "ctr": 0.0071,
+        "ctr_anterior": 0.007,
+        "posicao": 6.89,
+        "posicao_anterior": 6.59,
+        "observacao": "Supermetrics GW: teste expirado em 2026-10-21; consultas feitas na cota diária gratuita",
+        "paginas_teste": {
+          "https://awrbaterias.com.br/": {
+            "cliques": 30,
+            "cliques_anterior": 42,
+            "impressoes": 2631,
+            "impressoes_anterior": 2500,
+            "posicao": 8.2,
+            "posicao_anterior": 8.38
+          },
+          "https://awrbaterias.com.br/baterias-em/canoas/": {
+            "cliques": 2,
+            "cliques_anterior": 1,
+            "impressoes": 265,
+            "impressoes_anterior": 274,
+            "posicao": 6.14,
+            "posicao_anterior": 5.9
+          },
+          "https://awrbaterias.com.br/produto/bateria-heliar-45ah-h45be/": {
+            "cliques": 2,
+            "cliques_anterior": 0,
+            "impressoes": 128,
+            "impressoes_anterior": 123,
+            "posicao": 5.24,
+            "posicao_anterior": 6.85
+          },
+          "https://awrbaterias.com.br/bateria-estacionaria/": {
+            "status": "sem_dados_no_periodo_nem_no_anterior"
+          }
+        }
+      }
     }
   ]
 }
