@@ -26,3 +26,7 @@ Formato: data · o que foi feito/decidido · por quê · como medir · resultado
 - Não tentei update_trigger/fire_trigger (bloqueados em execução agendada; decisão de 01/12 mantida).
 - Registrado: Bethina, Arthur e João Cidades suspensos por device_absent desde 01/12 → ordens D-029 a D-034 sem executor até o Mac voltar. Não criei ordens novas na planilha (ninguém para executar).
 - Atualizei a referência orgânica do painel (~351 cliques/dia). Medir: Saúde do site da próxima quarta.
+
+## 03/12/2026 — rotina diária
+- Sem ação em agentes (mesma restrição). Sem ordens novas na planilha (executores suspensos).
+- Evidência nova para oportunidades #3 e #11: em "bateria novo hamburgo entrega" o protótipo Lovable segue 1º e a AWR ocupa 8/10 resultados com 8 URLs em 6 hosts que competem entre si; bateriasgravatai.com.br promete "40 min". Proposta (nível 3, W): escolher /baterias-em/novo-hamburgo/ como canônica e 301 das demais AWR; noindex/despublicar o protótipo. Medir: posição e cliques de /baterias-em/novo-hamburgo/ no Search Console 28 dias depois.

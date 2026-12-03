@@ -33,3 +33,8 @@ O Didier antigo (trig_01DAANGChr6xd2qPdEBocdpL) ainda está ativo e roda no mesm
 | Supermetrics – Google Ads (AW) | ❌ | `[TRIAL_EXPIRED] ... expired on 2026-10-21 (ID: 2014364)` — suporte b940d999a447652d | Assinar ou reconectar |
 | Windsor.ai – Instagram | ✅ | 0 posts em 7 dias | — |
 | Tarefas no Mac (Bethina, Arthur, João Cidades) | ❌ | enabled=false, suspension_reason device_absent (01/12) | Abrir o Claude no Mac e reativar as tarefas |
+
+## 03/12/2026
+| Supermetrics – Google Ads (AW) | ❌ | `[TRIAL_EXPIRED] ... expired on 2026-10-21 (ID: 2014364)` — suporte e917098d048533b2 | Assinar ou reconectar |
+| Windsor.ai – Instagram | ✅ | 0 posts em 7 dias | — |
+| WebFetch awr-connect-boost.lovable.app | ❌ | PROVENANCE_REQUIRED (permissão não respondida) | — |

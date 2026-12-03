@@ -43,3 +43,5 @@ Criada em 30/11/2026. Só fatos com fonte e data. Atualizar sempre que houver n�
 ## 02/12/2026
 - Orgânico do site A em alta: ~351 cliques/dia na semana até 01/12 (+14% semana a semana), contra ~149/dia em out/2026. A referência antiga do painel ficou desatualizada. Posição média piorou um pouco (6,59 → 6,89) enquanto impressões subiram 12%: o crescimento vem de mais consultas aparecendo, não de melhor ranking.
 - A home perdeu 29% dos cliques na semana (42 → 30) com impressões estáveis: tráfego está migrando para páginas internas (cidade/produto/rotas), não é sinal de penalização.
+
+- 03/12/2026: "bateria novo hamburgo entrega" — 8 dos 10 primeiros resultados são URLs da própria AWR (6 hosts), protótipo Lovable em 1º. Canibalização entre domínios é o problema local nº 1 em NH, não concorrência externa (só NF Baterias).
