@@ -38,3 +38,8 @@ O Didier antigo (trig_01DAANGChr6xd2qPdEBocdpL) ainda está ativo e roda no mesm
 | Supermetrics – Google Ads (AW) | ❌ | `[TRIAL_EXPIRED] ... expired on 2026-10-21 (ID: 2014364)` — suporte e917098d048533b2 | Assinar ou reconectar |
 | Windsor.ai – Instagram | ✅ | 0 posts em 7 dias | — |
 | WebFetch awr-connect-boost.lovable.app | ❌ | PROVENANCE_REQUIRED (permissão não respondida) | — |
+
+## 05/12/2026
+| Supermetrics – Google Ads (AW) | ⚠️ 1 consulta | 1ª consulta (Campaign, this_month) **funcionou** pela cota grátis diária; a 2ª: `[TRIAL_EXPIRED] ... Your free daily AI chat queries reset in 13 hours` — suporte c5f5a0012c02c87a | Assinar ou reconectar |
+| Windsor.ai | ✅ só Instagram | get_connectors: só instagram | Conectar Google Ads, Search Console, GA4 |
+| Catálogo e preços (tarefa) | ❌ 04/12 | `ROUTINE_RUN_FAILURE_REASON_USAGE_LIMIT_REACHED` | Limite de uso da conta Claude; ver plano/uso |

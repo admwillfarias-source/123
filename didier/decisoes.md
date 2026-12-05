@@ -30,3 +30,7 @@ Formato: data · o que foi feito/decidido · por quê · como medir · resultado
 ## 03/12/2026 — rotina diária
 - Sem ação em agentes (mesma restrição). Sem ordens novas na planilha (executores suspensos).
 - Evidência nova para oportunidades #3 e #11: em "bateria novo hamburgo entrega" o protótipo Lovable segue 1º e a AWR ocupa 8/10 resultados com 8 URLs em 6 hosts que competem entre si; bateriasgravatai.com.br promete "40 min". Proposta (nível 3, W): escolher /baterias-em/novo-hamburgo/ como canônica e 301 das demais AWR; noindex/despublicar o protótipo. Medir: posição e cliques de /baterias-em/novo-hamburgo/ no Search Console 28 dias depois.
+
+## 05/12/2026 — rotina diária
+- **Alerta de teto:** conta 677 com R$ 1.401 em 01–04/12, projeção ≈ R$ 10,9 mil x teto R$ 6.000. Proposto ao William (nível 3, orçamento): limitar a conta a ≤ R$ 170/dia até 31/12, cortando primeiro o Shopping (R$ 117/conv) e preservando a pesquisa POA (R$ 16,83/conv). Medir: gasto acumulado em 15/12 ≤ R$ 3.300 e conversões/dia da pesquisa POA sem queda >20%.
+- Catálogo e preços falhou por limite de uso (04/12); não re-acionado (fire_trigger bloqueado). Sem mudança em agentes.

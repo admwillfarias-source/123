@@ -51,3 +51,11 @@ Ads (gasto ontem / novembro x teto R$ 6.000), cliques orgânicos, posição, con
 | Google Ads (gasto ontem / mês x teto) | não disponível | — | Supermetrics TRIAL_EXPIRED |
 | Posts Instagram | 0 | 7 dias até 02/12 | Windsor |
 | Vendas reais | não chegam a nenhum sistema conectado | — | — |
+
+## Atualização de 05/12/2026
+| Indicador | Valor | Período | Fonte |
+|---|---|---|---|
+| Gasto Google Ads conta 677 (mês x teto R$ 6.000) | R$ 1.401,25 em 4 dias (~R$ 350/dia); projeção ≈ R$ 10,9 mil (≈ +81%) | 01–04/12/2026 | Supermetrics AW (cota grátis diária) |
+| Conversões Ads conta 677 | 73,0 (~18/dia); custo/conv R$ 19,19 | 01–04/12/2026 | idem |
+| Custo/conv por campanha | Pesquisa POA R$ 16,83 · Gravataí/Cach./Alvorada R$ 22,73 · Shopping R$ 117,19 | 01–04/12/2026 | idem |
+| Contas 599 e 704, Operação B, orgânico | não disponível | — | cota Supermetrics esgotada após 1 consulta |

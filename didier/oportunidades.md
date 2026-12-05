@@ -6,7 +6,7 @@ Base: didier/diagnostico/2026-11-30/ (sites.md, concorrencia.md, equipe.md, dado
 | # | Oportunidade | Op. | Evidência | Impacto | Esforço | Prio | Dono | Status |
 |---|---|---|---|---|---|---|---|---|
 | 1 | Desativar o Didier antigo (trig_01DAANGChr6xd2qPdEBocdpL), que roda junto com o novo, gasta a cota do Supermetrics e usa GTM e prazos antigos | A+B | censo 30/11 | A | B | P1 | W | aberta |
-| 2 | Destravar dados: plano Supermetrics **ou** conectar Google Ads + Search Console + GA4 no Windsor.ai. Sem isso não há gasto, contatos nem orgânico medidos | A+B | integracoes.md | A | B | P1 | W | aberta |
+| 2 | (05/12: 1 consulta/dia ainda passa pela cota grátis) Destravar dados: plano Supermetrics **ou** conectar Google Ads + Search Console + GA4 no Windsor.ai. Sem isso não há gasto, contatos nem orgânico medidos | A+B | integracoes.md | A | B | P1 | W | aberta |
 | 3 | Tirar do índice o protótipo awr-connect-boost.lovable.app (noindex/despublicar) e checar as outras 6 cópias .lovable.app — é 1º em "bateria novo hamburgo" e "troca de bateria a domicílio porto alegre" | A | radar 30/11; ordem D-024 aberta desde 27/11 | A | B | P1 | W (Bet prepara no Lovable) | aberta |
 | 4 | Reconectar o Mac para reativar Arthur Estacionária (device_absent) e refazer login no wp-admin do site B (bloqueia D-007, D-016, D-033) | B | censo; D-016 | A | B | P1 | W | aberta |
 | 5 | Corrigir preço divergente: MF60AD R$ 729 na página de Porto Alegre x R$ 699 no resto; tabela "preço por marca" x cards; Heliar 80Ah R$ 2.415; MTX7L em dobro | A | sites.md #1, #2, #11; D-025 | A | B | P1 | W (preço) → Bet | aberta |
@@ -73,3 +73,5 @@ Base: didier/diagnostico/2026-11-30/ (sites.md, concorrencia.md, equipe.md, dado
 
 **Semana 4 (22–30/12) — medir**
 - Comparar 28 dias antes/depois: cliques orgânicos, CTR dos itens mexidos, contatos (WhatsApp/ligação) por página e custo por contato no Ads. Relatório mensal em 01/01.
+
+| 51 | (05/12) Conter o gasto da conta 677 ao teto: ~R$ 350/dia projeta ≈ R$ 10,9 mil em dezembro. Reduzir/pausar Shopping POA (R$ 117/conv) e limitar a conta a ≤ R$ 170/dia | A | Supermetrics 01–04/12 | A | B | P1 | W (orçamento) | proposta |
