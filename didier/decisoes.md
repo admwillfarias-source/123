@@ -34,3 +34,6 @@ Formato: data · o que foi feito/decidido · por quê · como medir · resultado
 ## 05/12/2026 — rotina diária
 - **Alerta de teto:** conta 677 com R$ 1.401 em 01–04/12, projeção ≈ R$ 10,9 mil x teto R$ 6.000. Proposto ao William (nível 3, orçamento): limitar a conta a ≤ R$ 170/dia até 31/12, cortando primeiro o Shopping (R$ 117/conv) e preservando a pesquisa POA (R$ 16,83/conv). Medir: gasto acumulado em 15/12 ≤ R$ 3.300 e conversões/dia da pesquisa POA sem queda >20%.
 - Catálogo e preços falhou por limite de uso (04/12); não re-acionado (fire_trigger bloqueado). Sem mudança em agentes.
+
+## 06/12/2026 — rotina diária
+- Sem dado novo (Supermetrics sem cota). Nenhuma ação em agentes; proposta de limitar a conta 677 a ≤ R$ 170/dia segue pendente do William.
