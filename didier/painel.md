@@ -59,3 +59,12 @@ Ads (gasto ontem / novembro x teto R$ 6.000), cliques orgânicos, posição, con
 | Conversões Ads conta 677 | 73,0 (~18/dia); custo/conv R$ 19,19 | 01–04/12/2026 | idem |
 | Custo/conv por campanha | Pesquisa POA R$ 16,83 · Gravataí/Cach./Alvorada R$ 22,73 · Shopping R$ 117,19 | 01–04/12/2026 | idem |
 | Contas 599 e 704, Operação B, orgânico | não disponível | — | cota Supermetrics esgotada após 1 consulta |
+
+## Atualização de 07/12/2026 (semanal)
+| Indicador | Valor | Período | Fonte |
+|---|---|---|---|
+| Google Ads 677 | não disponível hoje; última leitura R$ 1.401 em 01–04/12 | — | Supermetrics TRIAL_EXPIRED |
+| Cliques orgânicos A | sem leitura nova; última 2.459/7 dias (~351/dia) | até ~01/12 | Saúde do site |
+| Posts Instagram | 0 (35 dias sem post) | 01–07/12/2026 | Windsor |
+| Operação B | não disponível | — | — |
+| Vendas reais | não chegam a nenhum sistema conectado | — | — |
