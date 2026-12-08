@@ -48,3 +48,8 @@ O Didier antigo (trig_01DAANGChr6xd2qPdEBocdpL) ainda está ativo e roda no mesm
 | Supermetrics – Google Ads (AW) | ❌ | 1ª consulta do dia: `[TRIAL_EXPIRED] ... expired on 2026-10-21 (ID: 2014364) ... reset in 13 hours` — suporte 0f486342373e391c | Assinar ou reconectar |
 | Windsor.ai – Instagram | ✅ | 0 posts em 7 dias | — |
 | WebFetch Store API awrbaterias.com.br | ❌ | `PROVENANCE_REQUIRED … permission request for this URL was not answered in time` | — |
+
+## 08/12/2026
+| Supermetrics – Google Ads (AW) | ❌ | 1ª consulta do dia: `[TRIAL_EXPIRED] ... expired on 2026-10-21 (ID: 2014364) ... reset in 13 hours` — suporte a708920b8aa9f3a8 | Assinar ou reconectar |
+| Windsor.ai – Instagram | ✅ | só instagram conectado; 0 posts em 7 dias | Conectar Google Ads, Search Console, GA4 |
+| Tarefas no Mac (Bethina, Arthur) | ✅ | voltaram a rodar em 07/12 à noite | — |

@@ -41,3 +41,7 @@ Formato: data · o que foi feito/decidido · por quê · como medir · resultado
 ## 07/12/2026 — relatório semanal
 - Sem dado novo (Supermetrics TRIAL_EXPIRED na 1ª consulta; Store API via WebFetch = PROVENANCE_REQUIRED). Nenhuma ação em agentes.
 - Mantidas as 3 decisões pendentes do William: limitar conta 677 a ≤ R$ 170/dia (Shopping primeiro), desativar o Didier antigo, destravar dados (Supermetrics pago ou Windsor com Ads+SC+GA4). Acrescentada: investigar a Postagem no Instagram (3 disparos/dia, 0 posts em 35 dias).
+
+## 08/12/2026 — rotina diária
+- Mac do William voltou: Bethina e Arthur rodaram em 07/12 à noite (SUCCEEDED); João Cidades foi desativado em 08/12 01:35. Ordens D-029 a D-034 voltam a ter executor. Medir: status das ordens na aba "Ordens do Didier" na próxima leitura.
+- Sem dado de Ads/SC (Supermetrics TRIAL_EXPIRED). Nenhuma ação em agentes. Decisões pendentes mantidas.
