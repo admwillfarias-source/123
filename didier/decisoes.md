@@ -45,3 +45,7 @@ Formato: data · o que foi feito/decidido · por quê · como medir · resultado
 ## 08/12/2026 — rotina diária
 - Mac do William voltou: Bethina e Arthur rodaram em 07/12 à noite (SUCCEEDED); João Cidades foi desativado em 08/12 01:35. Ordens D-029 a D-034 voltam a ter executor. Medir: status das ordens na aba "Ordens do Didier" na próxima leitura.
 - Sem dado de Ads/SC (Supermetrics TRIAL_EXPIRED). Nenhuma ação em agentes. Decisões pendentes mantidas.
+
+## 09/12/2026 — rotina diária
+- Tentativa de acrescentar PROTOCOLO DIDIER ao Placar da meta e corrigir o fato "40 a 50 baterias/dia" → "cerca de 30/dia (out/2026)". Backup commitado; update_trigger recusado pela plataforma (mudança de tarefa agendada exige aprovação do William em turno com mensagem dele). **Conclusão: a autoridade da seção 3 (fire_trigger, update_trigger) não é executável em rodada agendada** — não repetir; passar a preparar a mudança e pedir ao William. Proposta em didier/backups/2026-12-09-placar-da-meta-PROPOSTA.txt. Medir: relatorios/placar-da-meta/ com arquivo após a segunda 14/12.
+- Orgânico 7d −6,6% com impressões +2,8% e posição melhor → CTR é o gargalo (0,65% x 0,71%). Prioridade de title/meta nas páginas de maior impressão quando Bethina voltar.

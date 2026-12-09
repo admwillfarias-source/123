@@ -68,3 +68,7 @@ Ads (gasto ontem / novembro x teto R$ 6.000), cliques orgânicos, posição, con
 | Posts Instagram | 0 (35 dias sem post) | 01–07/12/2026 | Windsor |
 | Operação B | não disponível | — | — |
 | Vendas reais | não chegam a nenhum sistema conectado | — | — |
+
+## 09/12/2026
+- A orgânico (SC, 7d x 7d anteriores, fonte Saúde do site): cliques 2.311 (−6,6%), ≈330/dia; impressões 357.544 (+2,8%); CTR 0,65% (era 0,71%); posição 6,61 (era 6,90).
+- A Google Ads: não disponível (Supermetrics). B estacionária: não disponível. Instagram: 0 posts/7d. Vendas reais: não disponível em nenhum sistema.

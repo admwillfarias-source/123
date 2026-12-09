@@ -53,3 +53,9 @@ O Didier antigo (trig_01DAANGChr6xd2qPdEBocdpL) ainda está ativo e roda no mesm
 | Supermetrics – Google Ads (AW) | ❌ | 1ª consulta do dia: `[TRIAL_EXPIRED] ... expired on 2026-10-21 (ID: 2014364) ... reset in 13 hours` — suporte a708920b8aa9f3a8 | Assinar ou reconectar |
 | Windsor.ai – Instagram | ✅ | só instagram conectado; 0 posts em 7 dias | Conectar Google Ads, Search Console, GA4 |
 | Tarefas no Mac (Bethina, Arthur) | ✅ | voltaram a rodar em 07/12 à noite | — |
+
+## 09/12/2026
+| Supermetrics – Ads (AW) e Search Console (GW) | ❌ | `[TRIAL_EXPIRED] ... expired on 2026-10-21 (ID: 2014364) ... reset in 13 hours` (cota grátis do dia já consumida) — suporte 41ea9af2b9a10301 / ab774a0e92fa956e | Assinar ou reconectar; ou Ads+SC+GA4 no Windsor |
+| Windsor.ai – Instagram | ✅ | 0 posts em 7 dias | — |
+| update_trigger (prompt do Placar) | ❌ | `In a scheduled task's run, a call that creates, changes or deletes a scheduled task needs the user's approval` | William aplica ou aprova numa mensagem |
+| Tarefas no Mac (Bethina, Arthur) | ❌ | enabled=false, device_absent (08/12) | Abrir o Claude no Mac e reativar |
