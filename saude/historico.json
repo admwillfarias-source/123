@@ -365,6 +365,109 @@
           }
         }
       }
+    },
+    {
+      "data": "2026-12-09",
+      "core_web_vitals": {
+        "status": "nao_medido",
+        "motivo": "Supermetrics PSI: NOT_AUTHENTICATED; WebFetch API PageSpeed (home mobile): PROVENANCE_REQUIRED (permissão de URL não respondida a tempo)",
+        "medicoes": []
+      },
+      "funcional": [
+        {
+          "pagina": "https://awrbaterias.com.br/",
+          "abre": true,
+          "canonical_unica_propria": true,
+          "whatsapp": true,
+          "telefone": true,
+          "busca_veiculo": true,
+          "botao_pedido": true,
+          "title": "Baterias em Porto Alegre | Entrega e Troca em 35 Min | AWR",
+          "inconsistencias": [
+            "socorro 35 min vs blog 40 min",
+            "garantia 24 meses no FAQ vs 6-24 meses nos cards",
+            "'Pague só na instalação' vs 'Pague na entrega'",
+            "Excell 100Ah com imagem de 95ah; nobreak 12V 7Ah em 'Mais vendidos'"
+          ]
+        },
+        {
+          "pagina": "https://awrbaterias.com.br/baterias-em/canoas/",
+          "abre": true,
+          "canonical_unica_propria": true,
+          "whatsapp": true,
+          "telefone": true,
+          "title": "Bateria em Canoas | Troca no Local em até 35 min",
+          "MF60AD": "R$ 699,00 (igual à home)",
+          "inconsistencias": [
+            "entrega domingo 10h-18h vs loja sem horário de domingo",
+            "tabela de aplicação cita M60GD/M60GE vs produto M60AD",
+            "item 'Moura 12V 7Ah' e 'Freedom DF1000' com nome incompleto",
+            "letras soltas M/H/Z como títulos"
+          ]
+        },
+        {
+          "pagina": "https://awrbaterias.com.br/bateria-estacionaria/",
+          "status": "nao_verificado",
+          "motivo": "WebFetch: PROVENANCE_REQUIRED"
+        },
+        {
+          "pagina": "https://awrbaterias.com.br/produto/bateria-heliar-45ah-h45be/",
+          "abre": true,
+          "canonical_unica_propria": true,
+          "whatsapp": true,
+          "telefone": true,
+          "preco": "R$ 440,00",
+          "estoque": "Em estoque",
+          "inconsistencias": [
+            "slug h45be vs título/SKU Heliar 48Ah H48BE (persistente desde 25/11)",
+            "'Instalação grátis' vs taxa R$ 25 em Alvorada/Viamão/Sapiranga"
+          ]
+        },
+        {
+          "pagina": "https://bateriasportoalegre.com.br/",
+          "redireciona": "302 para https://awrbaterias.com.br/baterias-em/porto-alegre/"
+        }
+      ],
+      "search_console_7d": {
+        "cliques": 2311,
+        "cliques_7d_anteriores": 2473,
+        "impressoes": 357544,
+        "impressoes_7d_anteriores": 347906,
+        "ctr": 0.0065,
+        "ctr_anterior": 0.0071,
+        "posicao": 6.61,
+        "posicao_anterior": 6.9,
+        "observacao": "Supermetrics GW: teste expirado em 2026-10-21; consultas feitas na cota diária gratuita",
+        "paginas_teste": {
+          "https://awrbaterias.com.br/": {
+            "cliques": 32,
+            "cliques_anterior": 30,
+            "impressoes": 2825,
+            "impressoes_anterior": 2660,
+            "posicao": 9.29,
+            "posicao_anterior": 8.28
+          },
+          "https://awrbaterias.com.br/baterias-em/canoas/": {
+            "cliques": 4,
+            "cliques_anterior": 2,
+            "impressoes": 322,
+            "impressoes_anterior": 271,
+            "posicao": 5.78,
+            "posicao_anterior": 6.19
+          },
+          "https://awrbaterias.com.br/produto/bateria-heliar-45ah-h45be/": {
+            "cliques": 1,
+            "cliques_anterior": 2,
+            "impressoes": 105,
+            "impressoes_anterior": 132,
+            "posicao": 6.61,
+            "posicao_anterior": 5.42
+          },
+          "https://awrbaterias.com.br/bateria-estacionaria/": {
+            "status": "sem_dados_no_periodo_nem_no_anterior"
+          }
+        }
+      }
     }
   ]
 }
