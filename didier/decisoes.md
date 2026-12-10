@@ -49,3 +49,8 @@ Formato: data · o que foi feito/decidido · por quê · como medir · resultado
 ## 09/12/2026 — rotina diária
 - Tentativa de acrescentar PROTOCOLO DIDIER ao Placar da meta e corrigir o fato "40 a 50 baterias/dia" → "cerca de 30/dia (out/2026)". Backup commitado; update_trigger recusado pela plataforma (mudança de tarefa agendada exige aprovação do William em turno com mensagem dele). **Conclusão: a autoridade da seção 3 (fire_trigger, update_trigger) não é executável em rodada agendada** — não repetir; passar a preparar a mudança e pedir ao William. Proposta em didier/backups/2026-12-09-placar-da-meta-PROPOSTA.txt. Medir: relatorios/placar-da-meta/ com arquivo após a segunda 14/12.
 - Orgânico 7d −6,6% com impressões +2,8% e posição melhor → CTR é o gargalo (0,65% x 0,71%). Prioridade de title/meta nas páginas de maior impressão quando Bethina voltar.
+
+## 10/12/2026 — rotina diária
+- Registradas as mudanças que o William fez no Google Ads em 09/12 (fonte: tarefa "Verificação 14 dias", leitura em 24/12). Alerta: orçamentos ≈ R$ 315/dia x teto R$ 6.000/mês → necessário ≈ R$ 130/dia de 10 a 31/12 (estimativa, depende do gasto real de 05–09/12). Proposta ao William: confirmar se o teto de R$ 6.000 vale para dezembro; se valer, baixar Campeãs ou Shopping primeiro (Shopping R$ 117/conv). Medir: gasto acumulado em 15/12 e 24/12.
+- Alerta de medição: "Pedido concluído - Site" como conversão principal pode contar em dobro com WhatsApp/ligação e treinar o CPA desejado para pedido de site (que não é venda). Medir: na verificação de 24/12, % das conversões da POA que são "Pedido concluído" e se ligações caíram.
+- Sem dado novo (Supermetrics TRIAL_EXPIRED). Nenhuma ação em agentes.

@@ -72,3 +72,8 @@ Ads (gasto ontem / novembro x teto R$ 6.000), cliques orgânicos, posição, con
 ## 09/12/2026
 - A orgânico (SC, 7d x 7d anteriores, fonte Saúde do site): cliques 2.311 (−6,6%), ≈330/dia; impressões 357.544 (+2,8%); CTR 0,65% (era 0,71%); posição 6,61 (era 6,90).
 - A Google Ads: não disponível (Supermetrics). B estacionária: não disponível. Instagram: 0 posts/7d. Vendas reais: não disponível em nenhum sistema.
+
+### Atualização 10/12/2026
+- Google Ads 677: não disponível (Supermetrics TRIAL_EXPIRED). Orçamentos configurados em 09/12 ≈ R$ 315/dia (POA 170, Campeãs 80, Shopping 50, Moto 15) — fonte: tarefa "Verificação 14 dias".
+- Instagram: 0 posts nos 14 dias até 10/12 (Windsor).
+- Orgânico, GA4, estacionária: não disponível.
