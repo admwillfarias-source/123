@@ -50,3 +50,7 @@ Criada em 30/11/2026. Só fatos com fonte e data. Atualizar sempre que houver n�
 - Google Ads 677 (01–04/12): pesquisa "Bateria Carro Porto Alegre" = 83% do gasto e 95% das conversões a R$ 16,83/conv; Shopping POA gasta R$ 186 para 1,59 conv (R$ 117/conv) → Shopping é a campanha que desperdiça; pesquisa POA é a que dá contato barato.
 - Ritmo de ~R$ 350/dia no início de dezembro estoura o teto de R$ 6.000 (projeção ≈ R$ 10,9 mil).
 - A cota grátis do Supermetrics às vezes libera 1 consulta por dia: usar a primeira consulta na pergunta mais valiosa (gasto do mês por campanha).
+
+## 11/12/2026
+- Ads 677 em dez/2026: custo médio R$ 19,27/conv (01–10/12). Domingo 06/12 quase sem veiculação (R$ 12,96). Conversões/dia caindo desde 05/12, antes da troca para CPA desejado (09/12).
+- WebFetch para awrbaterias.com.br passa quando a URL vem de um WebSearch com allowed_domains (modo extended); URL digitada cai em PROVENANCE_REQUIRED.

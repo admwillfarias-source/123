@@ -77,3 +77,14 @@ Ads (gasto ontem / novembro x teto R$ 6.000), cliques orgânicos, posição, con
 - Google Ads 677: não disponível (Supermetrics TRIAL_EXPIRED). Orçamentos configurados em 09/12 ≈ R$ 315/dia (POA 170, Campeãs 80, Shopping 50, Moto 15) — fonte: tarefa "Verificação 14 dias".
 - Instagram: 0 posts nos 14 dias até 10/12 (Windsor).
 - Orgânico, GA4, estacionária: não disponível.
+
+## Atualização de 11/12/2026
+| Indicador | Valor | Período | Fonte |
+|---|---|---|---|
+| Gasto Ads conta 677 (mês x teto) | R$ 3.198,21; projeção ≈ R$ 9.914 (+65%); ≈ R$ 133/dia para fechar no teto | 01–10/12/2026 | Supermetrics AW |
+| Conversões Ads conta 677 | 166 (16,6/dia); R$ 19,27/conv | 01–10/12/2026 | idem |
+| Ads ontem | R$ 271,06 · 145 cliques · 4 conv (R$ 67,77/conv) x média 7d R$ 346,76 · 18,0 conv | 10/12 x 03–09/12 | idem |
+| Domingo 06/12 | R$ 12,96 · 9 cliques | 06/12 | idem |
+| Páginas de produto | erro de hospedagem ("Este site não está acessível no momento") | 11/12 08:00 e 09:10 BRT | Catálogo e preços; WebFetch do Didier |
+| Cliques orgânicos | não lidos hoje (cota grátis usada no Ads) | — | — |
+| Vendas reais | não chegam a nenhum sistema conectado | — | — |

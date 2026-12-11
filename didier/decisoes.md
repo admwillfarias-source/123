@@ -54,3 +54,10 @@ Formato: data · o que foi feito/decidido · por quê · como medir · resultado
 - Registradas as mudanças que o William fez no Google Ads em 09/12 (fonte: tarefa "Verificação 14 dias", leitura em 24/12). Alerta: orçamentos ≈ R$ 315/dia x teto R$ 6.000/mês → necessário ≈ R$ 130/dia de 10 a 31/12 (estimativa, depende do gasto real de 05–09/12). Proposta ao William: confirmar se o teto de R$ 6.000 vale para dezembro; se valer, baixar Campeãs ou Shopping primeiro (Shopping R$ 117/conv). Medir: gasto acumulado em 15/12 e 24/12.
 - Alerta de medição: "Pedido concluído - Site" como conversão principal pode contar em dobro com WhatsApp/ligação e treinar o CPA desejado para pedido de site (que não é venda). Medir: na verificação de 24/12, % das conversões da POA que são "Pedido concluído" e se ligações caíram.
 - Sem dado novo (Supermetrics TRIAL_EXPIRED). Nenhuma ação em agentes.
+
+## 11/12/2026 — rotina diária
+- **Alerta enviado (PushNotification):** páginas de produto com erro de hospedagem (Catálogo 8/8 + confirmação do Didier ao vivo). Recomendação ao William: testar no celular; se o cliente também vê o erro, acionar a hospedagem e pausar o Shopping (leva direto para /produto/) até voltar. Medir: página de produto 200 com preço no próximo WebFetch; conversões/dia do Ads voltando a ≥ 12.
+- Ads 10/12: 4 conv a R$ 67,77 (x R$ 19,26 na média de 7 dias), 1º dia inteiro com CPA desejado R$ 13 na POA. Não recomendar ainda voltar ao teto de CPC (a tarefa de 24/12 já tem a regra de decisão); reler em 12–14/12 com as conversões atrasadas. Se 3 dias seguidos < 8 conv/dia com site no ar, propor subir o CPA desejado para ~R$ 19 (custo real médio de 01–09/12).
+- Teto: R$ 3.198 em 10 dias; para R$ 6.000 no mês → ≈ R$ 133/dia. Mantida a proposta de cortar Shopping primeiro.
+- Domingo 06/12 com R$ 12,96 de gasto: anúncios quase desligados no domingo. Não propor ligar agora (teto já estourando); registrar para janeiro.
+- Sem ação em agentes (mesma restrição).
