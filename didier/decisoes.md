@@ -61,3 +61,8 @@ Formato: data · o que foi feito/decidido · por quê · como medir · resultado
 - Teto: R$ 3.198 em 10 dias; para R$ 6.000 no mês → ≈ R$ 133/dia. Mantida a proposta de cortar Shopping primeiro.
 - Domingo 06/12 com R$ 12,96 de gasto: anúncios quase desligados no domingo. Não propor ligar agora (teto já estourando); registrar para janeiro.
 - Sem ação em agentes (mesma restrição).
+
+## 12/12/2026 — rotina diária
+- Páginas de produto voltaram (4/5 ao vivo com preço e WhatsApp). Alerta de 11/12 encerrado; aviso enviado. A recomendação de pausar o Shopping por site fora do ar deixa de valer (o corte do Shopping por custo — R$ 117/conv — continua proposto). Medir: conversões/dia de 11–13/12 voltando a ≥ 12 (ler quando houver cota).
+- M60GX com 4xx: deixado para o Catálogo e preços (18/12), sem ordem nova.
+- Sem dado de Ads (TRIAL_EXPIRED). Nenhuma ação em agentes.

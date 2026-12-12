@@ -54,3 +54,6 @@ Criada em 30/11/2026. Só fatos com fonte e data. Atualizar sempre que houver n�
 ## 11/12/2026
 - Ads 677 em dez/2026: custo médio R$ 19,27/conv (01–10/12). Domingo 06/12 quase sem veiculação (R$ 12,96). Conversões/dia caindo desde 05/12, antes da troca para CPA desejado (09/12).
 - WebFetch para awrbaterias.com.br passa quando a URL vem de um WebSearch com allowed_domains (modo extended); URL digitada cai em PROVENANCE_REQUIRED.
+
+## 12/12/2026
+- A queda das páginas de produto durou pelo menos de 11/12 08:00 a 11/12 ~12:00 BRT; em 12/12 ~09:00 estavam no ar. Enquanto durou, home e páginas de cidade continuaram respondendo → o problema atingiu só /produto/ (hospedagem/firewall por rota).

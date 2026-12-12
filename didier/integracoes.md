@@ -65,3 +65,8 @@ O Didier antigo (trig_01DAANGChr6xd2qPdEBocdpL) ainda está ativo e roda no mesm
 | WebFetch awrbaterias.com.br (URL digitada) | ❌ | `PROVENANCE_REQUIRED … permission request … not answered in time`; contornado buscando a URL no WebSearch (extended, allowed_domains) | — |
 | Site A – página de produto ao vivo | ❌ | "Hospedagem de Sites \| Página não encontrada" / "Este site não está acessível no momento" | Verificar hospedagem/firewall |
 | Arthur Estacionária | ❌ | enabled=false, device_absent (10/12 21:37 UTC) | Abrir o Claude no Mac |
+
+## 12/12/2026
+| Supermetrics – Google Ads (AW) | ❌ | 1ª consulta do dia: `[TRIAL_EXPIRED] ... expired on 2026-10-21 (ID: 2014364) ... reset in 13 hours` — suporte 9812b8886ca0548c | Assinar ou reconectar |
+| Site A – páginas de produto ao vivo | ✅ voltou | 4 de 5 lidas ao vivo com preço e botões; M60GX = client_error | — |
+| Arthur Estacionária | ❌ | enabled=false, device_absent (11/12 21:37 UTC) | Abrir o Claude no Mac |
