@@ -88,3 +88,15 @@ Ads (gasto ontem / novembro x teto R$ 6.000), cliques orgânicos, posição, con
 | Páginas de produto | erro de hospedagem ("Este site não está acessível no momento") | 11/12 08:00 e 09:10 BRT | Catálogo e preços; WebFetch do Didier |
 | Cliques orgânicos | não lidos hoje (cota grátis usada no Ads) | — | — |
 | Vendas reais | não chegam a nenhum sistema conectado | — | — |
+
+## Atualização de 13/12/2026
+| Indicador | Valor | Período | Fonte |
+|---|---|---|---|
+| Gasto Ads 677 no mês | R$ 3.818,47 · 212 conv · R$ 18,01/conv | 01–12/12 | Supermetrics AW |
+| Ritmo para o teto | R$ 114,82/dia até 31/12 (projeção atual ≈ R$ 9.864) | 13–31/12 | cálculo |
+| Ads ontem | R$ 327,65 · 7 conv (pode subir com atraso) | 12/12 | Supermetrics AW |
+| Cliques orgânicos | 1.881 (269/dia), −26,9% x 2.572 | 06–12/12 x 29/11–05/12 | Supermetrics GW |
+| Impressões / CTR / posição | 317.726 (−12%) / 0,59% (x 0,71%) / ~7,2 (x ~6,7) | idem | idem |
+| Meta 500 cliques/dia | 54% | 06–12/12 | cálculo |
+| Contatos/vendas reais | não disponível (vendas não chegam a nenhum sistema) | — | — |
+| Operação B | não disponível (cota esgotada) | — | — |

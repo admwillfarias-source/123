@@ -57,3 +57,6 @@ Criada em 30/11/2026. Só fatos com fonte e data. Atualizar sempre que houver n�
 
 ## 12/12/2026
 - A queda das páginas de produto durou pelo menos de 11/12 08:00 a 11/12 ~12:00 BRT; em 12/12 ~09:00 estavam no ar. Enquanto durou, home e páginas de cidade continuaram respondendo → o problema atingiu só /produto/ (hospedagem/firewall por rota).
+- 13/12/2026: conversões do Ads 677 chegam com atraso grande (10/12 lido como 4 conv em 11/12 e como 18 em 13/12). Não julgar o dia de ontem pelas conversões; usar 3+ dias de defasagem.
+- 13/12/2026: orgânico caiu de ~367 para ~269 cliques/dia entre 29/11–05/12 e 06–12/12, com CTR 0,71→0,59% e posição 6,7→7,2; coincidiu com erro de hospedagem nas páginas de produto (10–11/12).
+- 13/12/2026: Supermetrics grátis libera ~2 consultas/dia e só dados a partir de ~14 dias atrás (results start 29/11).

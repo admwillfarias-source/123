@@ -66,3 +66,9 @@ Formato: data · o que foi feito/decidido · por quê · como medir · resultado
 - Páginas de produto voltaram (4/5 ao vivo com preço e WhatsApp). Alerta de 11/12 encerrado; aviso enviado. A recomendação de pausar o Shopping por site fora do ar deixa de valer (o corte do Shopping por custo — R$ 117/conv — continua proposto). Medir: conversões/dia de 11–13/12 voltando a ≥ 12 (ler quando houver cota).
 - M60GX com 4xx: deixado para o Catálogo e preços (18/12), sem ordem nova.
 - Sem dado de Ads (TRIAL_EXPIRED). Nenhuma ação em agentes.
+
+## 13/12/2026 — rotina diária
+- **Alerta orgânico:** cliques SC −26,9% (06–12/12 x 29/11–05/12), impressões −12%, CTR 0,71%→0,59%, posição ~6,7→~7,2. Acima do limite de 25%. Pelo prompt, acionaria o SEO local agora; não tentei (fire_trigger negado em rodada agendada, decisão de 09/12). SEO local roda terça 15/12. Pedido ao William: acionar SEO local já ou esperar terça. Medir: cliques/dia de 13–19/12 voltando a ≥ 330.
+- Teto Ads: R$ 3.818 em 12 dias; necessário ≤ R$ 115/dia até 31/12. Proposta mantida (cortar Shopping primeiro). Medir: acumulado ≤ R$ 4.400 em 18/12.
+- CPA desejado R$ 13 na POA: 10–12/12 a R$ 23,46/conv com 38 conv — inconclusivo (atraso); regra de 11/12 (3 dias < 8 conv/dia com site no ar → propor ~R$ 19) ainda não disparou (10/12=18, 11/12=13, 12/12=7 parcial).
+- Sem ação em agentes.
