@@ -72,3 +72,8 @@ Formato: data · o que foi feito/decidido · por quê · como medir · resultado
 - Teto Ads: R$ 3.818 em 12 dias; necessário ≤ R$ 115/dia até 31/12. Proposta mantida (cortar Shopping primeiro). Medir: acumulado ≤ R$ 4.400 em 18/12.
 - CPA desejado R$ 13 na POA: 10–12/12 a R$ 23,46/conv com 38 conv — inconclusivo (atraso); regra de 11/12 (3 dias < 8 conv/dia com site no ar → propor ~R$ 19) ainda não disparou (10/12=18, 11/12=13, 12/12=7 parcial).
 - Sem ação em agentes.
+
+## 14/12/2026 — relatório semanal
+- Sem dado novo: cota grátis do Supermetrics consumida antes do Didier (suporte 299e38d677c12afc). Reforça a decisão pendente de desativar o Didier antigo e destravar dados.
+- Arthur Estacionária foi pausado pela plataforma (device_absent) em 13/12: ordens do site B ficam sem executor até o Mac voltar. Medir: enabled=true e last_run SUCCEEDED na próxima leitura.
+- Mantidas: teto Ads (≤ R$ 115/dia, Shopping primeiro), regra de CPA R$ 13 (3 dias < 8 conv/dia → propor ~R$ 19). Nenhuma ação em agentes.

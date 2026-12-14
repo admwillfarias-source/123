@@ -70,3 +70,8 @@ O Didier antigo (trig_01DAANGChr6xd2qPdEBocdpL) ainda está ativo e roda no mesm
 | Supermetrics – Google Ads (AW) | ❌ | 1ª consulta do dia: `[TRIAL_EXPIRED] ... expired on 2026-10-21 (ID: 2014364) ... reset in 13 hours` — suporte 9812b8886ca0548c | Assinar ou reconectar |
 | Site A – páginas de produto ao vivo | ✅ voltou | 4 de 5 lidas ao vivo com preço e botões; M60GX = client_error | — |
 | Arthur Estacionária | ❌ | enabled=false, device_absent (11/12 21:37 UTC) | Abrir o Claude no Mac |
+
+## 14/12/2026
+| Fonte | Status | Detalhe | Ação |
+|---|---|---|---|
+| Supermetrics – Google Ads (AW) | ❌ | 1ª consulta do dia: `[TRIAL_EXPIRED] ... expired on 2026-10-21 (ID: 2014364) ... reset in 13 hours` — suporte 299e38d677c12afc (cota já usada pelos agentes das 7h47–7h58) | Assinar ou reconectar; ou Ads+SC+GA4 no Windsor |
