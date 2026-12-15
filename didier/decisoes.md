@@ -77,3 +77,10 @@ Formato: data · o que foi feito/decidido · por quê · como medir · resultado
 - Sem dado novo: cota grátis do Supermetrics consumida antes do Didier (suporte 299e38d677c12afc). Reforça a decisão pendente de desativar o Didier antigo e destravar dados.
 - Arthur Estacionária foi pausado pela plataforma (device_absent) em 13/12: ordens do site B ficam sem executor até o Mac voltar. Medir: enabled=true e last_run SUCCEEDED na próxima leitura.
 - Mantidas: teto Ads (≤ R$ 115/dia, Shopping primeiro), regra de CPA R$ 13 (3 dias < 8 conv/dia → propor ~R$ 19). Nenhuma ação em agentes.
+
+## 15/12/2026 — rotina diária
+- Sem dado de Ads/SC: Supermetrics TRIAL_EXPIRED já na 1ª consulta (suportes 146dfad7eb1022ed, ad74f3fdd7ae18cd). Teto de Ads e queda orgânica seguem sem leitura nova desde 13/12.
+- Equipe: SEO local e Radar rodaram hoje (SUCCEEDED, ~12–14 min); Arthur voltou (14/12 23:41 SUCCEEDED, 44 s); nenhuma falha nas 21 tarefas lidas. SEO local não gravou nada no repositório (sem PROTOCOLO DIDIER) → a leitura por página da queda orgânica não chega ao Didier.
+- Radar 15/12 reforça a oportunidade 3 (.lovable.app 1º em "bateria automotiva Porto Alegre"). Mantida como decisão do William. Medir: a palavra volta a mostrar awrbaterias.com.br como 1º resultado da AWR no radar de 01/01.
+- Instagram: 0 posts em 7 dias (Windsor, 15/12) — 9º dia seguido sem post. Mantido como pendência.
+- Nenhuma ação em agentes (restrição de 09/12).

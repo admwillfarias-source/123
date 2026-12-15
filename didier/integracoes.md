@@ -75,3 +75,8 @@ O Didier antigo (trig_01DAANGChr6xd2qPdEBocdpL) ainda está ativo e roda no mesm
 | Fonte | Status | Detalhe | Ação |
 |---|---|---|---|
 | Supermetrics – Google Ads (AW) | ❌ | 1ª consulta do dia: `[TRIAL_EXPIRED] ... expired on 2026-10-21 (ID: 2014364) ... reset in 13 hours` — suporte 299e38d677c12afc (cota já usada pelos agentes das 7h47–7h58) | Assinar ou reconectar; ou Ads+SC+GA4 no Windsor |
+
+## 15/12/2026
+| Supermetrics – Ads (AW) e Search Console (GW) | ❌ | 1ª consulta do dia: `[TRIAL_EXPIRED] ... expired on 2026-10-21 (ID: 2014364) ... reset in 13 hours` — suportes 146dfad7eb1022ed / ad74f3fdd7ae18cd | Assinar/reconectar ou Ads+SC no Windsor |
+| Windsor.ai – Instagram | ✅ | 0 posts em 7 dias | — |
+| list_triggers | ✅ | 21 tarefas, nenhuma falha | — |
