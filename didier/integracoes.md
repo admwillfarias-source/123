@@ -80,3 +80,9 @@ O Didier antigo (trig_01DAANGChr6xd2qPdEBocdpL) ainda está ativo e roda no mesm
 | Supermetrics – Ads (AW) e Search Console (GW) | ❌ | 1ª consulta do dia: `[TRIAL_EXPIRED] ... expired on 2026-10-21 (ID: 2014364) ... reset in 13 hours` — suportes 146dfad7eb1022ed / ad74f3fdd7ae18cd | Assinar/reconectar ou Ads+SC no Windsor |
 | Windsor.ai – Instagram | ✅ | 0 posts em 7 dias | — |
 | list_triggers | ✅ | 21 tarefas, nenhuma falha | — |
+
+
+## 16/12/2026
+- Supermetrics AW: TRIAL_EXPIRED de novo na 1ª consulta (suporte f22161bffab8e61b); cota diária consumida pelos agentes das 7h48–7h58.
+- WebSearch: devolve só resultados dos EUA/marketplaces para "bateria automotiva Porto Alegre entrega" — não serve para checar SERP local; usar o Radar (dias 1 e 15).
+- Planilha "Inventário SEO" pelo conector Claude Docs (read/update, engine workbook): ✅ funciona (gravadas D-040 e D-041, revisão 90).

@@ -100,3 +100,13 @@ Ads (gasto ontem / novembro x teto R$ 6.000), cliques orgânicos, posição, con
 | Meta 500 cliques/dia | 54% | 06–12/12 | cálculo |
 | Contatos/vendas reais | não disponível (vendas não chegam a nenhum sistema) | — | — |
 | Operação B | não disponível (cota esgotada) | — | — |
+
+## 16/12/2026 (rotina diária)
+| Indicador | Valor | Período | Fonte |
+|---|---|---|---|
+| Cliques orgânicos A | 1.703 (≈243/dia), −26,4% x 2.315 | 09–15/12 x 02–08/12 (provável) | Saúde do site (Supermetrics GW, cota diária) |
+| Impressões A | 289.288, −19,2% x 357.961 | idem | idem |
+| CTR / posição A | 0,59% (era 0,65%) / 7,18 (era 6,62) | idem | idem |
+| Meta 500 cliques/dia | 49% | idem | cálculo |
+| Ads 677 (gasto ontem, mês x teto) | não disponível | — | Supermetrics TRIAL_EXPIRED |
+| Vendas reais | não chegam a nenhum sistema conectado | — | — |

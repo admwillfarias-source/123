@@ -84,3 +84,10 @@ Formato: data · o que foi feito/decidido · por quê · como medir · resultado
 - Radar 15/12 reforça a oportunidade 3 (.lovable.app 1º em "bateria automotiva Porto Alegre"). Mantida como decisão do William. Medir: a palavra volta a mostrar awrbaterias.com.br como 1º resultado da AWR no radar de 01/01.
 - Instagram: 0 posts em 7 dias (Windsor, 15/12) — 9º dia seguido sem post. Mantido como pendência.
 - Nenhuma ação em agentes (restrição de 09/12).
+
+## 16/12/2026 — rotina diária
+- **Orgânico −26,4% (09–15/12 x 02–08/12), 2ª semana seguida acima do limite de 25%.** ≈ 243 cliques/dia (era ~351 no fim de nov). Como o SEO local já rodou em 15/12 e não grava a leitura por página, criei a ordem **D-040** para a Bethina (que tem Site Kit) abrir a queda por página/consulta e corrigir títulos/metas na autonomia dela. Medir: linha D-040 preenchida até 23/12 e cliques/dia 16–22/12 ≥ 270 (parar a queda) na Saúde do site de 23/12.
+- **D-041** (Bethina): contradições da home/Canoas da Saúde do site. Medir: Saúde do site de 23/12 sem as 6 inconsistências.
+- Hipótese registrada (não comprovada): cópias *.lovable.app indexadas (D-024, aberta há 19 dias) disputam as mesmas consultas — Canoas perdeu ~6 posições e a home perdeu metade dos cliques com posição estável. A D-040 pede para conferir.
+- Sem dado de Ads (TRIAL_EXPIRED, suporte f22161bffab8e61b). Teto de dezembro sem leitura desde 13/12 (último: R$ 3.818 em 12 dias; precisava ≤ R$ 115/dia).
+- Nenhuma ação em agentes (restrição de 09/12).
