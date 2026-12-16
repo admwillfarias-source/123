@@ -468,6 +468,105 @@
           }
         }
       }
+    },
+    {
+      "data": "2026-12-16",
+      "core_web_vitals": {
+        "status": "nao_medido",
+        "motivo": "Supermetrics PSI: NOT_AUTHENTICATED; WebFetch API PageSpeed (home mobile): PROVENANCE_REQUIRED (permissão de URL não respondida a tempo)",
+        "medicoes": []
+      },
+      "funcional": [
+        {
+          "pagina": "https://awrbaterias.com.br/",
+          "abre": true,
+          "fonte": "cópia do WebFetch de 2026-12-15 23:56 UTC",
+          "canonical_unica_propria": true,
+          "whatsapp": true,
+          "telefone": true,
+          "busca_veiculo": true,
+          "botao_pedido": true,
+          "title": "Baterias em Porto Alegre | Entrega e Troca em 35 Min | AWR",
+          "inconsistencias": [
+            "Moura MA5-D '5Ah' no título vs '110 Ah' nas tags/WhatsApp",
+            "socorro 35 min vs blog Canoas 40 min",
+            "garantia 'até 24 meses' vs 6 meses na MA5-D",
+            "FAQ seg-sáb 8h-18h vs horários variados das lojas"
+          ]
+        },
+        {
+          "pagina": "https://awrbaterias.com.br/baterias-em/canoas/",
+          "abre": true,
+          "canonical_unica_propria": "provavel (leitor viu canonical própria no cabeçalho, sem tag link no markdown)",
+          "whatsapp": true,
+          "telefone": true,
+          "title": "Bateria em Canoas | Troca no Local em até 35 min",
+          "MF60AD": "R$ 699,00",
+          "inconsistencias": [
+            "entrega domingo 10h-18h vs loja só seg-sáb",
+            "'Plantão ativo' vs 'não atendemos 24 horas'",
+            "MA5-D 5Ah vs 110Ah",
+            "tabela cita M60GD/M60GE e HF60DD vs produtos M60AD/HE50GD",
+            "Excell 100Ah com imagem de 95Ah"
+          ]
+        },
+        {
+          "pagina": "https://awrbaterias.com.br/bateria-estacionaria/",
+          "status": "nao_verificado",
+          "motivo": "WebFetch: PROVENANCE_REQUIRED"
+        },
+        {
+          "pagina": "https://awrbaterias.com.br/produto/bateria-heliar-45ah-h45be/",
+          "status": "nao_verificado",
+          "motivo": "WebFetch: PROVENANCE_REQUIRED"
+        },
+        {
+          "pagina": "https://bateriasportoalegre.com.br/",
+          "status": "nao_verificado",
+          "motivo": "WebFetch: PROVENANCE_REQUIRED"
+        }
+      ],
+      "search_console_7d": {
+        "cliques": 1703,
+        "cliques_7d_anteriores": 2315,
+        "impressoes": 289288,
+        "impressoes_7d_anteriores": 357961,
+        "ctr": 0.0059,
+        "ctr_anterior": 0.0065,
+        "posicao": 7.18,
+        "posicao_anterior": 6.62,
+        "observacao": "Supermetrics GW: teste expirado em 2026-10-21; consultas feitas na cota diária gratuita",
+        "alerta": "queda de 26,4% nos cliques (limite 25%)",
+        "paginas_teste": {
+          "https://awrbaterias.com.br/": {
+            "cliques": 17,
+            "cliques_anterior": 32,
+            "impressoes": 2290,
+            "impressoes_anterior": 2856,
+            "posicao": 8.79,
+            "posicao_anterior": 9.45
+          },
+          "https://awrbaterias.com.br/baterias-em/canoas/": {
+            "cliques": 4,
+            "cliques_anterior": 4,
+            "impressoes": 263,
+            "impressoes_anterior": 330,
+            "posicao": 11.6,
+            "posicao_anterior": 5.87
+          },
+          "https://awrbaterias.com.br/produto/bateria-heliar-45ah-h45be/": {
+            "cliques": 4,
+            "cliques_anterior": 1,
+            "impressoes": 46,
+            "impressoes_anterior": 109,
+            "posicao": 4.37,
+            "posicao_anterior": 6.79
+          },
+          "https://awrbaterias.com.br/bateria-estacionaria/": {
+            "status": "sem_dados_no_periodo_nem_no_anterior"
+          }
+        }
+      }
     }
   ]
 }
