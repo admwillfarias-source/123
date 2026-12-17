@@ -91,3 +91,9 @@ Formato: data · o que foi feito/decidido · por quê · como medir · resultado
 - Hipótese registrada (não comprovada): cópias *.lovable.app indexadas (D-024, aberta há 19 dias) disputam as mesmas consultas — Canoas perdeu ~6 posições e a home perdeu metade dos cliques com posição estável. A D-040 pede para conferir.
 - Sem dado de Ads (TRIAL_EXPIRED, suporte f22161bffab8e61b). Teto de dezembro sem leitura desde 13/12 (último: R$ 3.818 em 12 dias; precisava ≤ R$ 115/dia).
 - Nenhuma ação em agentes (restrição de 09/12).
+
+## 17/12/2026 — rotina diária
+- Sem dado de Ads/SC (TRIAL_EXPIRED, suporte cf44ea1d49e0ea5b). Teto de dezembro e queda orgânica sem leitura nova; D-040/D-041 aguardam a Bethina (terça 22/12).
+- Arthur Estacionária desativado pela plataforma (device_absent) desde 16/12 21:37. Não reativo (não é falha do agente; depende do Mac do William). Medir: enabled=true e last_run SUCCEEDED na próxima leitura.
+- Instagram: 0 posts em 7 dias (11º dia sem post) com 3 disparos/dia da Postagem. Mantido como decisão do William.
+- Nenhuma ação em agentes (restrição de 09/12).
