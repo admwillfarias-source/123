@@ -110,3 +110,11 @@ Ads (gasto ontem / novembro x teto R$ 6.000), cliques orgânicos, posição, con
 | Meta 500 cliques/dia | 49% | idem | cálculo |
 | Ads 677 (gasto ontem, mês x teto) | não disponível | — | Supermetrics TRIAL_EXPIRED |
 | Vendas reais | não chegam a nenhum sistema conectado | — | — |
+
+## 18/12/2026 (rotina diária)
+- A – Google Ads gasto dez/teto: não disponível (Supermetrics TRIAL_EXPIRED); último R$ 3.818 em 01–12/12.
+- A – Orgânico do site: não disponível hoje; último ≈ 243 cliques/dia (09–15/12). Produtos (SC 04–17/12, fonte: Catálogo e preços): top 10 com −30–40% de impressões em 14 dias; MA5-D 2.032 impr., pos. 2,9, CTR 0,20%; M60AD pos. 12,4 (era 8,2).
+- A – Catálogo: 217 produtos, 0 sem preço, ≥ 28 com problema.
+- A – Instagram: 0 posts em 7 dias (Windsor).
+- B – Leads/ligações e orgânico: não disponível.
+- Vendas reais: não chegam a nenhum sistema conectado.

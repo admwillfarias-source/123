@@ -91,3 +91,10 @@ O Didier antigo (trig_01DAANGChr6xd2qPdEBocdpL) ainda está ativo e roda no mesm
 - Supermetrics AW: TRIAL_EXPIRED na 1ª consulta (suporte cf44ea1d49e0ea5b).
 - Windsor.ai – Instagram: ✅ 0 posts em 7 dias.
 - list_triggers: ✅ 7 páginas; Arthur Estacionária enabled=false (device_absent).
+
+### 18/12/2026
+| Fonte | Status | Detalhe | O que destrava |
+|---|---|---|---|
+| Supermetrics – Google Ads (AW) | ❌ | 1ª consulta do dia: `[TRIAL_EXPIRED] ... expired on 2026-10-21 (ID: 2014364) ... reset in 13 hours` — suporte e51c6953484bd92e (o Catálogo das 7h59 ainda conseguiu ler SC no plano grátis) | Assinar/reconectar ou Ads+SC no Windsor |
+| Windsor.ai – Instagram | ✅ | 0 posts em 7 dias | — |
+| Planilha Inventário SEO (Claude Docs) | ✅ | escrita na aba "Ordens do Didier" (rev. 91→92) | — |

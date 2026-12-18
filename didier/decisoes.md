@@ -97,3 +97,8 @@ Formato: data · o que foi feito/decidido · por quê · como medir · resultado
 - Arthur Estacionária desativado pela plataforma (device_absent) desde 16/12 21:37. Não reativo (não é falha do agente; depende do Mac do William). Medir: enabled=true e last_run SUCCEEDED na próxima leitura.
 - Instagram: 0 posts em 7 dias (11º dia sem post) com 3 disparos/dia da Postagem. Mantido como decisão do William.
 - Nenhuma ação em agentes (restrição de 09/12).
+
+## 18/12/2026 — rotina diária
+- **D-042** (Bethina, Alta): CTR dos produtos de mais impressão (MA5-D posição 2,9 e CTR 0,20%; HE60DD, Eletran, Z60D), canonical das 8 URLs ?region_id=90000 e nomes x código. Por quê: top 10 de produtos perdeu 30–40% de impressões em 14 dias; ganhar CTR compensa parte sem esperar posição. Medir: CTR 14 dias após a mudança (MA5-D ≥ 1%). Preço duplicado do HS180TE fica para o William (soma à D-025).
+- Arthur Estacionária voltou (enabled=true, rodou 17/12 23:11). Ordens do site B (D-032, D-033) voltam a ter executor. Medir: linhas preenchidas até 20/12.
+- Sem dado de Ads/SC (TRIAL_EXPIRED, suporte e51c6953484bd92e). Nenhuma ação em agentes (restrição de 09/12).
