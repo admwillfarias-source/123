@@ -102,3 +102,7 @@ Formato: data · o que foi feito/decidido · por quê · como medir · resultado
 - **D-042** (Bethina, Alta): CTR dos produtos de mais impressão (MA5-D posição 2,9 e CTR 0,20%; HE60DD, Eletran, Z60D), canonical das 8 URLs ?region_id=90000 e nomes x código. Por quê: top 10 de produtos perdeu 30–40% de impressões em 14 dias; ganhar CTR compensa parte sem esperar posição. Medir: CTR 14 dias após a mudança (MA5-D ≥ 1%). Preço duplicado do HS180TE fica para o William (soma à D-025).
 - Arthur Estacionária voltou (enabled=true, rodou 17/12 23:11). Ordens do site B (D-032, D-033) voltam a ter executor. Medir: linhas preenchidas até 20/12.
 - Sem dado de Ads/SC (TRIAL_EXPIRED, suporte e51c6953484bd92e). Nenhuma ação em agentes (restrição de 09/12).
+
+## 19/12/2026 — rotina diária
+- **Alerta de teto:** conta 677 em ≈ R$ 5.156 em 01–19/12 (05–19: R$ 3.754,40; 01–04: R$ 1.401,25), ritmo ≈ R$ 260/dia → ≈ R$ 8,3 mil no mês. Proposta ao William (mantida desde 09/12, agora urgente): para respeitar R$ 6.000, baixar para ≈ R$ 70/dia até 31/12 — cortar primeiro Campeãs (R$ 25,50/conv) e Shopping (R$ 17,51/conv), preservar a POA (R$ 16,39/conv); ou confirmar que dezembro pode passar do teto. Medir: gasto acumulado em 24/12 e 31/12.
+- Nenhuma ação em agentes (restrição de 09/12).

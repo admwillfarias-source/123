@@ -118,3 +118,12 @@ Ads (gasto ontem / novembro x teto R$ 6.000), cliques orgânicos, posição, con
 - A – Instagram: 0 posts em 7 dias (Windsor).
 - B – Leads/ligações e orgânico: não disponível.
 - Vendas reais: não chegam a nenhum sistema conectado.
+
+## 19/12/2026
+| Indicador | Valor | Período | Fonte |
+|---|---|---|---|
+| Gasto Ads 677 no mês | ≈ R$ 5.156 (estimado: 01–04 R$ 1.401,25 + 05–19 R$ 3.754,40); projeção ≈ R$ 8,3 mil (+38%); ≈ R$ 70/dia para fechar no teto | 01–19/12 | Supermetrics AW |
+| Conversões Ads 677 | 222,8 · R$ 16,85/conv (POA R$ 16,39; Shopping R$ 17,51; Campeãs R$ 25,50) | 05–19/12 | Supermetrics AW |
+| Instagram posts | 0 | 13–19/12 | Windsor |
+| Orgânico (SC) | não disponível | — | cota Supermetrics usada no Ads |
+| Vendas reais | não chegam a nenhum sistema conectado | — | — |
