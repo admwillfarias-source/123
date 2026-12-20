@@ -106,3 +106,9 @@ Formato: data · o que foi feito/decidido · por quê · como medir · resultado
 ## 19/12/2026 — rotina diária
 - **Alerta de teto:** conta 677 em ≈ R$ 5.156 em 01–19/12 (05–19: R$ 3.754,40; 01–04: R$ 1.401,25), ritmo ≈ R$ 260/dia → ≈ R$ 8,3 mil no mês. Proposta ao William (mantida desde 09/12, agora urgente): para respeitar R$ 6.000, baixar para ≈ R$ 70/dia até 31/12 — cortar primeiro Campeãs (R$ 25,50/conv) e Shopping (R$ 17,51/conv), preservar a POA (R$ 16,39/conv); ou confirmar que dezembro pode passar do teto. Medir: gasto acumulado em 24/12 e 31/12.
 - Nenhuma ação em agentes (restrição de 09/12).
+
+## 20/12/2026 — rotina diária
+- **Queda de conversões:** 19/12 = 5 conv (−71% x média 12–18/12 de 17,4/dia), custo/conv R$ 49. Quarto dia de 6 abaixo da média. Pela regra, acionaria o Auditor de conversões fora do horário; fire_trigger é recusado em execução agendada → pedido ao William. Medir: Vigia 21/12 confirma ou desfaz (atraso de conversão); Auditor de 24/12 aponta ação parada.
+- **Teto:** ≈ R$ 5.404 em 01–19/12; estoura em ≈ 23/12; projeção ≈ R$ 8,1 mil. Proposta mantida (R$ 50/dia até 31/12, cortar Campeãs e Shopping antes da POA, ou aceitar estouro).
+- Domingos 06 e 13/12 com R$ 13 e R$ 33 de gasto: confirmado padrão de anúncios quase desligados no domingo. Mantido para janeiro (teto).
+- Nenhuma ação em agentes (restrição de 09/12).

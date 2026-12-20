@@ -127,3 +127,11 @@ Ads (gasto ontem / novembro x teto R$ 6.000), cliques orgânicos, posição, con
 | Instagram posts | 0 | 13–19/12 | Windsor |
 | Orgânico (SC) | não disponível | — | cota Supermetrics usada no Ads |
 | Vendas reais | não chegam a nenhum sistema conectado | — | — |
+
+## Atualização 20/12/2026 (fonte: Supermetrics AW, conta 677; Windsor IG)
+- Ads 677 19/12: R$ 247,07 · 202 cliques · 5 conv (média 12–18/12: R$ 222,47 · 17,4 conv/dia)
+- Ads 677 mês 01–19/12: ≈ R$ 5.404 (teto R$ 6.000; projeção ≈ R$ 8,1 mil)
+- Orgânico: não disponível hoje (cota Supermetrics). Último: ≈ 243 cliques/dia (09–15/12)
+- Instagram: 0 posts em 7 dias
+- Vendas reais: não chegam a nenhum sistema conectado
+- Operação B: não disponível (sem fonte de leads/ligações conectada)
