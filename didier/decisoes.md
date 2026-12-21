@@ -112,3 +112,6 @@ Formato: data · o que foi feito/decidido · por quê · como medir · resultado
 - **Teto:** ≈ R$ 5.404 em 01–19/12; estoura em ≈ 23/12; projeção ≈ R$ 8,1 mil. Proposta mantida (R$ 50/dia até 31/12, cortar Campeãs e Shopping antes da POA, ou aceitar estouro).
 - Domingos 06 e 13/12 com R$ 13 e R$ 33 de gasto: confirmado padrão de anúncios quase desligados no domingo. Mantido para janeiro (teto).
 - Nenhuma ação em agentes (restrição de 09/12).
+
+## 21/12/2026
+- Sem mudanças em agentes (fire/update_trigger bloqueados em rodada agendada). Mantidos os 3 pedidos ao William: (1) conter gasto da conta 677 até 31/12; (2) desativar o Didier antigo; (3) liberar fonte de dados paga ou Ads+SC no Windsor. Medir: gasto de dez ≤ R$ 6.000; 1 só Didier disparando; consultas do Didier sem TRIAL_EXPIRED.
