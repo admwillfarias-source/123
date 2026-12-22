@@ -115,3 +115,6 @@ Formato: data · o que foi feito/decidido · por quê · como medir · resultado
 
 ## 21/12/2026
 - Sem mudanças em agentes (fire/update_trigger bloqueados em rodada agendada). Mantidos os 3 pedidos ao William: (1) conter gasto da conta 677 até 31/12; (2) desativar o Didier antigo; (3) liberar fonte de dados paga ou Ads+SC no Windsor. Medir: gasto de dez ≤ R$ 6.000; 1 só Didier disparando; consultas do Didier sem TRIAL_EXPIRED.
+
+## 22/12/2026
+- Sem dado novo (Supermetrics TRIAL_EXPIRED, suporte 776333c2383863c3). Estimativa: teto de R$ 6.000 da conta 677 estoura em 23/12. Mantidos os 3 pedidos ao William: (1) conter gasto da 677 até 31/12; (2) desativar o Didier antigo; (3) liberar fonte de dados. Arthur voltou a rodar (21/12). Nenhuma mudança em agentes.
