@@ -135,3 +135,10 @@ Ads (gasto ontem / novembro x teto R$ 6.000), cliques orgânicos, posição, con
 - Instagram: 0 posts em 7 dias
 - Vendas reais: não chegam a nenhum sistema conectado
 - Operação B: não disponível (sem fonte de leads/ligações conectada)
+
+## Atualização 23/12/2026
+- Orgânico awrbaterias.com.br (7 dias x 7 anteriores, Search Console via Saúde do site): 1.681 cliques (−1,5%) ≈ 240/dia (meta 500) · 309.720 impressões (+7,0%) · CTR 0,54% (0,59%) · posição 6,51 (7,18)
+- Ads 677: não disponível (TRIAL_EXPIRED). Estimativa de teto atingido em 23/12 (não é leitura)
+- Instagram: 0 posts em 7 dias (Windsor)
+- Core Web Vitals: não medidos (PSI sem login)
+- Vendas reais: não chegam a nenhum sistema conectado · Operação B: não disponível

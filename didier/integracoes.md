@@ -108,3 +108,8 @@ O Didier antigo (trig_01DAANGChr6xd2qPdEBocdpL) ainda está ativo e roda no mesm
 | Supermetrics – Google Ads (AW) | ❌ | 1ª consulta do dia: `[TRIAL_EXPIRED] ... expired on 2026-10-21 (ID: 2014364) ... reset in 13 hours` — suporte 776333c2383863c3 | Assinar/reconectar ou Ads+SC no Windsor |
 | Windsor.ai – Instagram | ✅ | 0 posts nos últimos 7 dias | — |
 | list_triggers | ✅ | 7 páginas, 30 tarefas, 0 falhas; Arthur reativado | — |
+
+### 23/12/2026
+| Supermetrics – Google Ads (AW) | ❌ | 1ª consulta do Didier: `[TRIAL_EXPIRED] ... expired on 2026-10-21 (ID: 2014364) ... reset in 13 hours` — suporte 98b274d99098d840 | Assinar/reconectar ou Ads+SC no Windsor |
+| Windsor.ai – Instagram | ✅ | 0 posts nos últimos 7 dias | — |
+| list_triggers | ✅ | 7 páginas, 30 tarefas, 0 falhas; Bethina e Arthur em espera (device_absent) | Mac do William online |

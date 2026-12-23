@@ -118,3 +118,9 @@ Formato: data · o que foi feito/decidido · por quê · como medir · resultado
 
 ## 22/12/2026
 - Sem dado novo (Supermetrics TRIAL_EXPIRED, suporte 776333c2383863c3). Estimativa: teto de R$ 6.000 da conta 677 estoura em 23/12. Mantidos os 3 pedidos ao William: (1) conter gasto da 677 até 31/12; (2) desativar o Didier antigo; (3) liberar fonte de dados. Arthur voltou a rodar (21/12). Nenhuma mudança em agentes.
+
+## 23/12/2026
+- Orgânico: 1.681 cliques em 7 dias (−1,5%), primeira semana sem queda >25% desde o início de dezembro; impressões +7% e posição 6,51 (de 7,18), mas CTR caiu para 0,54%. Leitura: o problema agora é CTR, não visibilidade → reforça D-042 (títulos/metas dos produtos de mais impressão). Meta D-040 (≥ 270 cliques/dia) não atingida (≈ 240/dia).
+- Bethina e Arthur em espera por device_absent (Mac offline): D-040/41/42 não foram executadas em 22/12. Pedido ao William: deixar o Mac ligado com o app do Claude aberto, ou rodar a Bethina manualmente. Medir: last_fired da Bethina ≥ 23/12 e linhas D-040/41/42 preenchidas.
+- Nova divergência de catálogo (Saúde do site): URL "heliar-45ah-h45be" vende Heliar 48Ah H48BE. Não é ordem nova: entra na D-042 (nomes x código). Mudança de URL é nível 3 → só com o William.
+- Sem dado de Ads (suporte 98b274d99098d840). Mantidos os 3 pedidos: conter gasto da 677; desativar Didier antigo; liberar fonte de dados.
