@@ -124,3 +124,8 @@ Formato: data · o que foi feito/decidido · por quê · como medir · resultado
 - Bethina e Arthur em espera por device_absent (Mac offline): D-040/41/42 não foram executadas em 22/12. Pedido ao William: deixar o Mac ligado com o app do Claude aberto, ou rodar a Bethina manualmente. Medir: last_fired da Bethina ≥ 23/12 e linhas D-040/41/42 preenchidas.
 - Nova divergência de catálogo (Saúde do site): URL "heliar-45ah-h45be" vende Heliar 48Ah H48BE. Não é ordem nova: entra na D-042 (nomes x código). Mudança de URL é nível 3 → só com o William.
 - Sem dado de Ads (suporte 98b274d99098d840). Mantidos os 3 pedidos: conter gasto da 677; desativar Didier antigo; liberar fonte de dados.
+
+## 24/12/2026
+- Sem dado novo (Supermetrics TRIAL_EXPIRED, suportes 63ef4d6255675f86 / 14e7044a3404b2dc). IG: 0 posts em 7 dias (52 dias sem post).
+- Novo: "Produtos do site" parou hoje esperando permissão do William na sessão dela (CSV semanal não sai até ele responder lá).
+- Mantidos os 3 pedidos: (1) gasto da 677 — teto provavelmente já passou, decidir se segura até 31/12; (2) desativar o Didier antigo (trig_01DAANGChr6xd2qPdEBocdpL); (3) liberar fonte de dados. Nenhuma mudança em agentes.

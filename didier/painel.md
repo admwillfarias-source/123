@@ -142,3 +142,11 @@ Ads (gasto ontem / novembro x teto R$ 6.000), cliques orgânicos, posição, con
 - Instagram: 0 posts em 7 dias (Windsor)
 - Core Web Vitals: não medidos (PSI sem login)
 - Vendas reais: não chegam a nenhum sistema conectado · Operação B: não disponível
+
+## 24/12/2026
+| Indicador | Valor | Período | Fonte |
+|---|---|---|---|
+| Gasto Ads 677 | não disponível (estimativa ≈ R$ 6,3–6,4 mil, acima do teto) | 01–23/12 | Supermetrics TRIAL_EXPIRED |
+| Cliques orgânicos | não disponível hoje; último: 1.681 / 7 dias (≈ 240/dia) | 16–22/12 | Saúde do site 23/12 |
+| Posts Instagram | 0 | 18–24/12 | Windsor |
+| Vendas reais | não chegam a nenhum sistema conectado | — | — |
