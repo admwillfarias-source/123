@@ -129,3 +129,7 @@ Formato: data · o que foi feito/decidido · por quê · como medir · resultado
 - Sem dado novo (Supermetrics TRIAL_EXPIRED, suportes 63ef4d6255675f86 / 14e7044a3404b2dc). IG: 0 posts em 7 dias (52 dias sem post).
 - Novo: "Produtos do site" parou hoje esperando permissão do William na sessão dela (CSV semanal não sai até ele responder lá).
 - Mantidos os 3 pedidos: (1) gasto da 677 — teto provavelmente já passou, decidir se segura até 31/12; (2) desativar o Didier antigo (trig_01DAANGChr6xd2qPdEBocdpL); (3) liberar fonte de dados. Nenhuma mudança em agentes.
+
+## 25/12/2026
+- **D-043** (Bethina, Alta; entra na aba "Ordens do Didier" quando o Mac voltar): (a) og:price diferente do preço exibido em Z60D (429 x 399) e MF72LD (1.030 x 969) — Google/redes podem mostrar preço errado; (b) renomear "Bateria Estacionária Moura Solar 12v 162ah 12ms162 Energia" e "Bateria Solar 12v 111ah Moura Estacionária 12ms111 Solarr" no padrão do "Moura Solar 12MS234 (220Ah)", sem mexer em URL/preço. Fonte: Catálogo 25/12. Medir: og:price = preço exibido na próxima auditoria; nomes corrigidos na /loja/.
+- Sem dado novo de Ads/SC (suporte ec781b3a4516b36b). IG 0 posts/7d. Mantidos os 3 pedidos: (1) gasto da 677 até 31/12; (2) desativar Didier antigo (trig_01DAANGChr6xd2qPdEBocdpL); (3) liberar fonte de dados. Nenhuma mudança em agentes.
