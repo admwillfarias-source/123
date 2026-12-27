@@ -150,3 +150,14 @@ Ads (gasto ontem / novembro x teto R$ 6.000), cliques orgânicos, posição, con
 | Cliques orgânicos | não disponível hoje; último: 1.681 / 7 dias (≈ 240/dia) | 16–22/12 | Saúde do site 23/12 |
 | Posts Instagram | 0 | 18–24/12 | Windsor |
 | Vendas reais | não chegam a nenhum sistema conectado | — | — |
+
+### 27/12/2026
+| Indicador | Valor | Período | Fonte |
+|---|---|---|---|
+| Cliques orgânicos A | 1.739 (≈248/dia), +3,0% x 1.688 | 20–26/12 x 13–19/12 | Supermetrics GW (cota grátis) |
+| Impressões orgânicas A | 298.770, +1,5% x 294.231 | idem | idem |
+| Cliques ontem | 315 (sáb) x 208 (sáb anterior), +51% | 26/12 x 19/12 | idem |
+| Meta 500 cliques/dia | 50% | 20–26/12 | cálculo |
+| Ads 677 | não disponível (TRIAL_EXPIRED) | — | — |
+| Instagram posts | 0 | 21–27/12 | Windsor |
+| Vendas reais | não chegam a nenhum sistema conectado | — | — |
