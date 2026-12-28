@@ -136,3 +136,6 @@ Formato: data · o que foi feito/decidido · por quê · como medir · resultado
 
 ## 26/12/2026
 - Sem dado novo (Supermetrics TRIAL_EXPIRED, suporte bb230ff43198242a; Windsor só Instagram). IG 0 posts/7d. Bethina/Arthur em device_absent. Mantidos os 3 pedidos: (1) gasto da 677 até 31/12; (2) desativar Didier antigo (trig_01DAANGChr6xd2qPdEBocdpL); (3) liberar fonte de dados. Nenhuma mudança em agentes.
+
+## 28/12/2026 (segunda, semanal)
+- Sem dado novo (Supermetrics TRIAL_EXPIRED, suporte 1b171036ee3ce162; Windsor só Instagram, 0 posts/7d). Semana 20–26/12 orgânico +3% (1.739 cliques). Bethina/Arthur em device_absent. Mantidos os 3 pedidos: (1) gasto da 677 até 31/12; (2) desativar Didier antigo; (3) liberar fonte de dados. Nenhuma mudança em agentes.

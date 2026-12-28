@@ -161,3 +161,12 @@ Ads (gasto ontem / novembro x teto R$ 6.000), cliques orgânicos, posição, con
 | Ads 677 | não disponível (TRIAL_EXPIRED) | — | — |
 | Instagram posts | 0 | 21–27/12 | Windsor |
 | Vendas reais | não chegam a nenhum sistema conectado | — | — |
+
+## Atualização de 28/12/2026
+| Indicador | Valor | Período | Fonte |
+|---|---|---|---|
+| Cliques orgânicos A | 1.739 (≈ 248/dia, +3,0%); 50% da meta de 500/dia | 20–26/12 | Search Console (Supermetrics, leitura de 27/12) |
+| Impressões orgânicas A | 298.770 (+1,5%) | 20–26/12 | idem |
+| Gasto Ads 677 / conversões | não disponível (TRIAL_EXPIRED) | dez/2026 | — |
+| Instagram posts | 0 | 22–28/12 | Windsor |
+| Operação B | não disponível (Arthur em espera, sem fonte) | — | — |
