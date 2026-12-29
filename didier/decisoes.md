@@ -139,3 +139,6 @@ Formato: data · o que foi feito/decidido · por quê · como medir · resultado
 
 ## 28/12/2026 (segunda, semanal)
 - Sem dado novo (Supermetrics TRIAL_EXPIRED, suporte 1b171036ee3ce162; Windsor só Instagram, 0 posts/7d). Semana 20–26/12 orgânico +3% (1.739 cliques). Bethina/Arthur em device_absent. Mantidos os 3 pedidos: (1) gasto da 677 até 31/12; (2) desativar Didier antigo; (3) liberar fonte de dados. Nenhuma mudança em agentes.
+
+## 29/12/2026
+- Sem dado novo (Supermetrics TRIAL_EXPIRED, suporte 20bf763a33727f5d; Windsor só Instagram, 0 posts/7d). Arthur reativado e rodou 1 min em 28/12; SEO local rodou hoje (19 min). Mantidos os 3 pedidos: (1) gasto da 677 até 31/12; (2) desativar Didier antigo; (3) liberar fonte de dados. Nenhuma mudança em agentes.
