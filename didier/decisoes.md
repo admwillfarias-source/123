@@ -142,3 +142,8 @@ Formato: data · o que foi feito/decidido · por quê · como medir · resultado
 
 ## 29/12/2026
 - Sem dado novo (Supermetrics TRIAL_EXPIRED, suporte 20bf763a33727f5d; Windsor só Instagram, 0 posts/7d). Arthur reativado e rodou 1 min em 28/12; SEO local rodou hoje (19 min). Mantidos os 3 pedidos: (1) gasto da 677 até 31/12; (2) desativar Didier antigo; (3) liberar fonte de dados. Nenhuma mudança em agentes.
+
+## 30/12/2026
+- Sem dado de Ads/SC (Supermetrics TRIAL_EXPIRED, suporte 7606ef9915346efa). IG voltou: 1 post em 29/12 (Campo Bom). Novo agente Comercial (resgate de orçamentos no WhatsApp) sob coordenação; medir: retomadas aprovadas/semana.
+- Achado: prompt da Bethina tem 3 fatos desatualizados (telefone de Alvorada/Viamão, Pix 3% em domicílio, tema via Lovable). Não alterado (tarefa do Mac do William; update_trigger bloqueado em rodada agendada) → pedido ao William. Risco: Bethina publicar desconto/telefone errado no site.
+- Taxa de R$ 90 de 31/12 a 03/01 (fonte: prompt do Comercial): Postagem IG e páginas não devem anunciar "entrega grátis" nesses dias. Mantidos pedidos: gasto da 677; desativar Didier antigo; fonte de dados.
