@@ -671,6 +671,83 @@
           }
         }
       }
+    },
+    {
+      "data": "2026-12-30",
+      "core_web_vitals": {
+        "status": "nao_medido",
+        "motivo": "Supermetrics PSI: NOT_AUTHENTICATED; WebFetch API PageSpeed (home mobile): PROVENANCE_REQUIRED (permissão de URL não respondida a tempo)",
+        "medicoes": []
+      },
+      "funcional": [
+        {
+          "pagina": "https://awrbaterias.com.br/",
+          "abre": true,
+          "fonte": "cópia do WebFetch de 2026-12-29 12:13 UTC",
+          "canonical_unica_propria": true,
+          "meta_description": true,
+          "whatsapp": true,
+          "telefone": true,
+          "busca_veiculo": true,
+          "botao_pedido": true,
+          "title": "Baterias em Porto Alegre | Entrega e Troca em 35 Min | AWR",
+          "inconsistencias": [
+            "FAQ domingo 10h-18h vs nenhuma loja com horário de domingo",
+            "35 min vs blog 40 min",
+            "taxa R$ 25: lista de cidades muda dentro do mesmo FAQ",
+            "garantia '24 meses' no FAQ vs 6-24 meses nos produtos",
+            "Excell 100Ah com imagem de 95Ah",
+            "textos colados ('taxaInforme o CEP', 'Ligue(51) 3516-5472')"
+          ]
+        },
+        {
+          "pagina": "https://awrbaterias.com.br/baterias-em/canoas/",
+          "abre": true,
+          "fonte": "cópia do WebFetch de 2026-12-30 03:18 UTC",
+          "canonical_unica_propria": "provavel (canonical própria nos metadados; tag não visível no markdown)",
+          "meta_description": true,
+          "whatsapp": true,
+          "telefone": true,
+          "title": "Bateria em Canoas | Troca no Local em até 35 min",
+          "inconsistencias": [
+            "entrega domingo vs loja só seg-sáb",
+            "'Plantão ativo' vs 'Não atendemos 24 horas'",
+            "tabela M60GD/M60GE e M70RD vs card M60AD",
+            "Excell 100Ah com imagem de 95Ah",
+            "textos colados",
+            "'3 messes'"
+          ]
+        },
+        {
+          "pagina": "https://awrbaterias.com.br/bateria-estacionaria/",
+          "status": "nao_verificado",
+          "motivo": "WebFetch: PROVENANCE_REQUIRED; página não aparece na busca para ser aberta por outro caminho"
+        },
+        {
+          "pagina": "https://awrbaterias.com.br/produto/bateria-heliar-45ah-h45be/",
+          "abre": true,
+          "canonical_unica_propria": "provavel (canonical própria nos metadados)",
+          "meta_description": true,
+          "whatsapp": true,
+          "telefone": true,
+          "preco": "R$ 440,00",
+          "title": "Bateria Heliar 48Ah H48BE | Preço e Instalação Grátis",
+          "inconsistencias": [
+            "URL/canonical 'heliar-45ah-h45be' vs produto 48Ah H48BE",
+            "Alvorada/Viamão/Sapiranga: grátis e R$ 25 ao mesmo tempo"
+          ]
+        },
+        {
+          "pagina": "https://bateriasportoalegre.com.br/baterias-em/porto-alegre/",
+          "status": "redireciona",
+          "redirecionamento": "302 Found para https://awrbaterias.com.br/"
+        }
+      ],
+      "search_console_7d": {
+        "status": "nao_medido",
+        "motivo": "Supermetrics GW: TRIAL_EXPIRED (teste expirou em 2026-10-21; cota diária gratuita já usada hoje, reinicia em ~14 h)",
+        "referencia_outro_agente": "Didier: 20-26/12 = 1.739 cliques (+3,0%), 298.770 impressões (+1,5%)"
+      }
     }
   ]
 }
