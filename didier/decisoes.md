@@ -147,3 +147,8 @@ Formato: data · o que foi feito/decidido · por quê · como medir · resultado
 - Sem dado de Ads/SC (Supermetrics TRIAL_EXPIRED, suporte 7606ef9915346efa). IG voltou: 1 post em 29/12 (Campo Bom). Novo agente Comercial (resgate de orçamentos no WhatsApp) sob coordenação; medir: retomadas aprovadas/semana.
 - Achado: prompt da Bethina tem 3 fatos desatualizados (telefone de Alvorada/Viamão, Pix 3% em domicílio, tema via Lovable). Não alterado (tarefa do Mac do William; update_trigger bloqueado em rodada agendada) → pedido ao William. Risco: Bethina publicar desconto/telefone errado no site.
 - Taxa de R$ 90 de 31/12 a 03/01 (fonte: prompt do Comercial): Postagem IG e páginas não devem anunciar "entrega grátis" nesses dias. Mantidos pedidos: gasto da 677; desativar Didier antigo; fonte de dados.
+
+## 31/12/2026
+- Sem dado de Ads/SC (TRIAL_EXPIRED, suporte 8c7a8426b69049b1). IG: 3 posts em 7 dias; Reel de cadeira de rodas teve o maior alcance (171 x 68 e 105) → sugerir mais Reels de nicho (cadeira, estacionária, moto) à pauta de segunda. Medir: alcance médio por formato em 7 dias.
+- "Produtos do site" bloqueada esperando permissão pela 2ª quinta → pedido ao William (responder na sessão dela ou trocar a permissão da tarefa). Medir: CSV produtos-awr-2027-01-07 entregue.
+- Gasto de dezembro da 677 fecha sem leitura; o mensal de 01/01 sai sem Ads se o Supermetrics não voltar. Mantidos pedidos: fonte de dados; desativar Didier antigo (trig_01DAANGChr6xd2qPdEBocdpL); corrigir 3 fatos no prompt da Bethina.

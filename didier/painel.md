@@ -179,3 +179,11 @@ Ads (gasto ontem / novembro x teto R$ 6.000), cliques orgânicos, posição, con
 | Instagram posts | 0 | 23–29/12 | Windsor |
 | Operação B | não disponível | — | — |
 | Vendas reais | não chegam a nenhum sistema conectado | — | — |
+
+### 31/12/2026
+| Indicador | Valor | Período | Fonte |
+|---|---|---|---|
+| Posts Instagram | 3 (alcance 68 / 105 / 171; Reel cadeira de rodas o maior) | 24–31/12/2026 | Windsor |
+| Ads 677 (gasto, conversões) | não disponível (TRIAL_EXPIRED) | dez/2026 | Supermetrics |
+| Cliques orgânicos | não disponível; última leitura 1.739 (≈248/dia) | 20–26/12/2026 | Supermetrics (antes de expirar) |
+| Vendas reais | não chegam a nenhum sistema conectado | — | — |
