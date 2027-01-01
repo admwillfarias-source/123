@@ -152,3 +152,10 @@ Formato: data · o que foi feito/decidido · por quê · como medir · resultado
 - Sem dado de Ads/SC (TRIAL_EXPIRED, suporte 8c7a8426b69049b1). IG: 3 posts em 7 dias; Reel de cadeira de rodas teve o maior alcance (171 x 68 e 105) → sugerir mais Reels de nicho (cadeira, estacionária, moto) à pauta de segunda. Medir: alcance médio por formato em 7 dias.
 - "Produtos do site" bloqueada esperando permissão pela 2ª quinta → pedido ao William (responder na sessão dela ou trocar a permissão da tarefa). Medir: CSV produtos-awr-2027-01-07 entregue.
 - Gasto de dezembro da 677 fecha sem leitura; o mensal de 01/01 sai sem Ads se o Supermetrics não voltar. Mantidos pedidos: fonte de dados; desativar Didier antigo (trig_01DAANGChr6xd2qPdEBocdpL); corrigir 3 fatos no prompt da Bethina.
+
+## 01/01/2027 (mensal de dezembro)
+- Dezembro fecha sem leitura de gasto (última: ≈ R$ 5.404 em 01–19/12; teto provavelmente estourado, não confirmado) e sem conversões de 20–31/12. Supermetrics TRIAL_EXPIRED (suporte 2eff1c3db500e624); Windsor só Instagram.
+- Orgânico: ≈351 → ≈248 cliques/dia no mês com posição melhor (6,89 → 6,51) → gargalo é CTR (0,71% → 0,54%). Prioridade de janeiro: D-042/D-043 (titles/metas e og:price dos produtos de mais impressão). Medir: CTR do site ≥ 0,70% em 7 dias até 31/01.
+- Ordens novas na planilha (rev. 99): D-043 (registrada hoje, criada em 25/12) e D-044 (/marca/ "a partir de R$ 425/379" abaixo do menor preço real — Radar 01/01). Dono: Bethina.
+- IG: 4 posts em dezembro, todos em 29–31/12; Reel cadeira de rodas 211 de alcance (maior). Mantido: sugerir Reels de nicho à pauta de segunda.
+- Mantidos os 3 pedidos ao William: (1) fonte de dados; (2) desativar Didier antigo (trig_01DAANGChr6xd2qPdEBocdpL), que rodou de novo hoje; (3) corrigir 3 fatos no prompt da Bethina + deixar o Mac ligado (Bethina/Arthur/Comercial dependem dele). Nenhuma mudança em agentes.

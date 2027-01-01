@@ -67,3 +67,4 @@ Criada em 30/11/2026. Só fatos com fonte e data. Atualizar sempre que houver n�
 - (18/12) Posts antigos com telefone divergente: 27/10 Petrópolis (51) 3574-9267; 29/10 Gravataí (51) 3128-2533 (o William informou 3128-2533 como Petrópolis).
 - 20/12: conversões Ads 677 caíram de 33/dia (14/12) para 5 (19/12) com custo diário estável (~R$ 200–280); custo/conv saiu de ~R$ 11 para R$ 49. Domingos de dez: R$ 13 e R$ 33 de gasto (veiculação quase zero).
 - 27/12/2026: Supermetrics GW (Search Console) funciona pela cota grátis diária mesmo com trial expirado; AW (Ads) não. Orgânico 20–26/12 ≈248 cliques/dia (+3% semana); sábado pós-Natal 26/12 teve 315 cliques (+51% x sábado anterior) — demanda reprimida do feriado.
+- [01/01/2027] Dezembro: posição orgânica melhorou (6,89→6,51) e cliques caíram 29% — CTR (0,71%→0,54%) é a alavanca, não ranqueamento. Instagram: Reel de nicho (cadeira de rodas) teve 211 de alcance, acima dos posts de cidade (79) e de aviso (150).

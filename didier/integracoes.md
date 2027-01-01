@@ -133,3 +133,10 @@ O Didier antigo (trig_01DAANGChr6xd2qPdEBocdpL) ainda está ativo e roda no mesm
 | Supermetrics – Search Console (GW) | ❌ | 1ª consulta do Didier: `[TRIAL_EXPIRED] ... expired on 2026-10-21 (ID: 2014364) ... reset in 13 hours` — suporte 20bf763a33727f5d | Assinar ou conectar SC no Windsor |
 | Windsor.ai – Instagram | ✅ | 0 posts em 7 dias | Conectar Google Ads, Search Console, GA4 |
 - 30/12/2026: Supermetrics GW TRIAL_EXPIRED (suporte 7606ef9915346efa). Windsor instagram OK (1 post 29/12).
+
+### 01/01/2027
+| Fonte | Status | Detalhe | O que o William precisa fazer |
+|---|---|---|---|
+| Supermetrics – Google Ads (AW) | ❌ | `[TRIAL_EXPIRED] Your free trial on team Team adm.willfarias has expired on 2026-10-21 (ID: 2014364)... reset in 13 hours` — suporte 2eff1c3db500e624 | Assinar ou reconectar com o time que pagou |
+| Windsor.ai | ✅ só Instagram | get_connectors: só instagram (17841407110783693) | Conectar Google Ads, Search Console, GA4 |
+| Planilha Inventário SEO | ✅ | escrita na aba "Ordens do Didier" (rev. 98→99) | — |

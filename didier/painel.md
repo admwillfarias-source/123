@@ -187,3 +187,14 @@ Ads (gasto ontem / novembro x teto R$ 6.000), cliques orgânicos, posição, con
 | Ads 677 (gasto, conversões) | não disponível (TRIAL_EXPIRED) | dez/2026 | Supermetrics |
 | Cliques orgânicos | não disponível; última leitura 1.739 (≈248/dia) | 20–26/12/2026 | Supermetrics (antes de expirar) |
 | Vendas reais | não chegam a nenhum sistema conectado | — | — |
+
+## 01/01/2027 — fechamento de dezembro/2026
+| Indicador | Valor | Período | Fonte |
+|---|---|---|---|
+| Cliques orgânicos A | ≈351/dia → ≈248/dia (−29%) | início x fim de dez | Search Console (Supermetrics, leituras de 02/12 e 27/12) |
+| CTR / posição A | 0,71% → 0,54% / 6,89 → 6,51 | idem | idem |
+| Gasto Ads 677 | ≈ R$ 5.404 até 19/12; 20–31/12 não lido; teto R$ 6.000 provavelmente ultrapassado (não confirmado) | dez/2026 | Supermetrics AW |
+| Conversões Ads 677 | 73 (01–04/12) + 222,8 (05–19/12); R$ 16,85/conv em 05–19/12 | dez/2026 | idem |
+| Posts Instagram | 4 (29/12 79; 30/12 150; 31/12 Reel 211; 31/12 Reel Ano Novo 156) | dez/2026 | Windsor |
+| Contatos por cidade/loja/marca, Merchant, contas 599/704, Operação B, GA4 | não disponível | — | sem fonte |
+| Vendas reais | não chegam a nenhum sistema conectado | — | — |
