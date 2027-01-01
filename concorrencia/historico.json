@@ -1503,6 +1503,354 @@
     "meta_biblioteca": "não foi possível ler: PROVENANCE_REQUIRED",
     "google_organico": "WebSearch não mostra anúncios pagos. Orgânico: lovable.app da AWR em 1º em 'bateria automotiva Porto Alegre', seguido de Baterias Porto, AWR, DISK POA, Legal; Legal 1º em 'bateria de carro entrega POA'; Canoas: Casa das Baterias (30 min) 1º, Sul Battery, AWR, Júpiter, Tecnobat; Gravataí: só domínios AWR; estacionária: AWR 1º, Ponto das Baterias, Baterias Porto, Total Baterias, Reche"
    }
+  },
+  {
+   "data": "2027-01-01",
+   "observacao": "Sexta coleta. WebSearch + WebFetch (só links vindos da busca; URLs digitadas deram PROVENANCE_REQUIRED). Comparação contra 2026-12-15. Home da AWR veio de cópia armazenada de 31/12/2026.",
+   "awr": {
+    "site": "https://awrbaterias.com.br/",
+    "precos": [
+     {
+      "item": "moura_60",
+      "modelo": "Moura M60AD",
+      "avista": 499.0,
+      "pix": 484.03,
+      "parcelado": "10x 49,90",
+      "troca": "com troca",
+      "instalacao": true,
+      "garantia": "24 meses",
+      "url": "https://awrbaterias.com.br/",
+      "var_pct": 0.0
+     },
+     {
+      "item": "heliar_60",
+      "modelo": "Heliar HE60DD",
+      "avista": 510.0,
+      "pix": 494.7,
+      "parcelado": "10x 51,00",
+      "troca": "com troca",
+      "sem_troca_acrescimo": 82.65,
+      "instalacao": true,
+      "garantia": "24 meses",
+      "url": "https://awrbaterias.com.br/produto/bateria-heliar-60ah-he60dd/",
+      "var_pct": 0.0
+     },
+     {
+      "item": "zetta_60",
+      "modelo": "Zetta Z60D",
+      "avista": 399.0,
+      "pix": 387.03,
+      "parcelado": "10x 39,90",
+      "troca": "com troca",
+      "instalacao": true,
+      "garantia": "18 meses",
+      "url": "https://awrbaterias.com.br/",
+      "var_pct": -7.0,
+      "nota": "caiu de 429 para 399"
+     },
+     {
+      "item": "moura_70_75",
+      "modelo": "Moura M70KD/M70KE 70Ah; M75LD 75Ah",
+      "avista": 759.0,
+      "pix": 736.23,
+      "avista_75": 779.0,
+      "pix_75": 755.63,
+      "troca": "com troca",
+      "instalacao": true,
+      "garantia": "24 meses",
+      "url": "https://awrbaterias.com.br/baterias/amperagem/70/",
+      "url2": "https://awrbaterias.com.br/",
+      "var_pct": 3.3,
+      "nota": "70Ah 735 (tabela antiga) -> 759 (página por amperagem); 75Ah estável 779"
+     },
+     {
+      "item": "estacionaria_60",
+      "modelo": "Freedom DF1000 70Ah",
+      "avista": 459.0,
+      "pix": 445.23,
+      "parcelado": "10x 45,90",
+      "troca": "com troca",
+      "garantia": "2 anos",
+      "url": "https://awrbaterias.com.br/",
+      "var_pct": 0.0
+     },
+     {
+      "item": "moto_5_6",
+      "modelo": "Moura MA5-D",
+      "avista": 199.0,
+      "pix": 193.03,
+      "parcelado": "10x 19,90",
+      "troca": "com troca",
+      "garantia": "6 meses",
+      "url": "https://awrbaterias.com.br/",
+      "var_pct": 0.0
+     }
+    ],
+    "ofertas": {
+     "prazo": "até 35 min POA/Grande POA (estimativa); Sapiranga mesmo dia; Guaíba dia seguinte; Caxias envio com rastreio",
+     "horario": "seg-sáb 8h-18h; dom 10h-18h; plantão 6h-8h29 e 18h01-22h R$ 60; dom/feriado R$ 90",
+     "pagamento": "Pix 3% off, dinheiro, débito, crédito 10x, na entrega",
+     "taxa": "R$ 25: Alvorada, Viamão, Sapiranga, Nova Santa Rita, Eldorado do Sul, Guaíba (lista ampliada)",
+     "headline": "Bateria arriou? Não fique parado! A AWR leva e instala sua bateria em até 35 minutos!",
+     "destaques": "instalação grátis*, teste alternador e diagnóstico grátis, desconto no casco; Heliar HE50GD R$ 485 e Moura M50ED R$ 469 na home"
+    },
+    "alertas": [
+     "porto-battery-boost.lovable.app (AWR) promete 'cerca de 30 minutos' e atendimento 6h-22h, divergente dos 35 min do site",
+     "/marca/ mostra 'Moura a partir de R$ 425' e 'Zetta a partir de R$ 379', abaixo de qualquer preço de produto listado",
+     "páginas de veículo da AWR indexadas para Jundiaí-SP e Ijuí-RS (fora da área)",
+     "lovable.app da AWR ocupa 1º e 2º em 'bateria automotiva Porto Alegre entrega'"
+    ]
+   },
+   "concorrentes": [
+    {
+     "nome": "Baterias Legal (POA)",
+     "site": "https://bateriaslegal.com.br/",
+     "lido": true,
+     "precos": [
+      {
+       "item": "moura_60",
+       "modelo": "M60GD/M60AD",
+       "preco_parcelado_total": 539.0,
+       "parcelado": "10x 53,90",
+       "ancora": "R$ 599",
+       "troca": "com troca",
+       "garantia": "24m",
+       "url": "https://bateriaslegal.com.br/",
+       "var_pct": 0.0
+      },
+      {
+       "item": "maxfor_60_ref",
+       "preco_parcelado_total": 399.0,
+       "troca": "com troca"
+      },
+      {
+       "item": "heliar_65_ref",
+       "preco_parcelado_total": 619.0,
+       "troca": "com troca"
+      }
+     ],
+     "ofertas": {
+      "prazo": "50 min grátis",
+      "horario": "seg-sex 8h-12h/13h30-18h; sáb 8h30-12h30",
+      "pagamento": "10x, na entrega"
+     },
+     "mudanca": "nenhuma"
+    },
+    {
+     "nome": "Sul Battery / Baterias Canoas",
+     "site": "https://www.bateriascanoas.com.br/",
+     "lido": true,
+     "precos": [
+      {
+       "item": "heliar_60",
+       "preco": 589.0,
+       "parcelado": "10x 58,90",
+       "ancora": "R$ 659",
+       "troca": "com troca",
+       "garantia": "24m",
+       "url": "https://www.bateriascanoas.com.br/",
+       "var_pct": 0.0
+      },
+      {
+       "item": "maxsul_60_ref",
+       "preco": 359.0,
+       "troca": "com troca"
+      },
+      {
+       "item": "econ_45_ref",
+       "preco": 359.0,
+       "ancora": "R$ 429",
+       "troca": "com troca",
+       "nota": "NOVO na home"
+      }
+     ],
+     "ofertas": {
+      "prazo": "até 40 min Canoas, grátis",
+      "horario": "seg-sex 8h-18h; sáb 8h-12h",
+      "pagamento": "10x, Pix com desconto, dinheiro, na entrega",
+      "destaque": "estoque limitado; links para lojas Esteio e Zona Norte POA"
+     },
+     "mudanca": "ECON 45Ah R$ 359 entrou; Heliar 60 agora descrito como 'à vista' (mesmo valor)"
+    },
+    {
+     "nome": "Reche Baterias (POA)",
+     "site": "https://rechebaterias.com.br/",
+     "lido": true,
+     "precos": [],
+     "ofertas": {
+      "prazo": "até 50 min conforme região",
+      "horario": "seg-sex 8h-18h; sáb 8h-12h",
+      "pagamento": "10x; Banricompras 4x",
+      "headline": "Seu carro parou? Levamos a bateria até você."
+     },
+     "mudanca": "segue sem preços ('Consulte o preço')"
+    },
+    {
+     "nome": "Becker Baterias (Caxias)",
+     "site": "https://beckerbaterias.com.br/",
+     "lido": true,
+     "precos": [
+      {
+       "item": "moura_60",
+       "preco": 499.0,
+       "ancora": "R$ 559",
+       "troca": "com troca",
+       "garantia": "24m",
+       "var_pct": 0.0
+      },
+      {
+       "item": "zetta_60",
+       "preco": 379.0,
+       "ancora": "R$ 409",
+       "troca": "com troca",
+       "garantia": "18m",
+       "var_pct": 0.0
+      },
+      {
+       "item": "maxfor_60_ref",
+       "preco": 299.0,
+       "troca": "com troca"
+      }
+     ],
+     "ofertas": {
+      "prazo": "até 50 min Caxias",
+      "horario": "seg-sex 8h-12h/13h30-18h30; sáb 8h-12h/13h30-15h",
+      "pagamento": "10x, na entrega"
+     },
+     "mudanca": "nenhuma"
+    },
+    {
+     "nome": "Moura Fácil",
+     "site": "https://mourafacil.moura.com.br/",
+     "lido": true,
+     "precos": [],
+     "ofertas": {
+      "prazo": "até 50 min",
+      "horario": "9h-18h dias úteis",
+      "pagamento": "após instalação, 10x, Pix, dinheiro",
+      "taxa": "grátis",
+      "promocao": "nenhuma visível"
+     },
+     "mudanca": "nenhuma"
+    },
+    {
+     "nome": "Ponto das Baterias POA",
+     "site": "https://pontodasbateriaspoa.com.br/",
+     "lido": true,
+     "precos": [],
+     "ofertas": {
+      "taxa": "grátis até 10 km",
+      "horario": "seg-sex 7h30-18h30; sáb 8h-13h; agendamento fora do horário",
+      "pagamento": "6x Visa/Master",
+      "destaque": "troca energizada grátis; teste grátis"
+     },
+     "mudanca": "menciona agendamento fora do horário"
+    },
+    {
+     "nome": "Central de Baterias (Caxias)",
+     "site": "https://centralbaterias.com.br/",
+     "lido": true,
+     "precos": [],
+     "ofertas": {
+      "horario": "seg-sex 8h-11h45/13h-18h30; sáb 8h-11h45",
+      "pagamento": "12x sem juros, na entrega"
+     },
+     "mudanca": "nenhuma"
+    },
+    {
+     "nome": "Freeway Baterias RS",
+     "site": "https://www.freewaybateriasrs.com.br/",
+     "lido": true,
+     "precos": [],
+     "ofertas": {
+      "horario": "seg-sex 8h-18h; sáb/dom fechado",
+      "pagamento": "na entrega; 3x; Moura 10x",
+      "taxa": "grátis, consulte bairro"
+     },
+     "mudanca": "nenhuma"
+    },
+    {
+     "nome": "Baterias Duran (Alvorada)",
+     "site": "https://www.bateriasduran.com.br/",
+     "lido": true,
+     "precos": [
+      {
+       "item": "ampera_60_ref",
+       "avista": 230.11,
+       "pix": 207.1,
+       "parcelado": "10x 23,01",
+       "troca": "com troca",
+       "sem_troca_acrescimo": 95.0,
+       "instalacao": false,
+       "url": "https://www.bateriasduran.com.br/sessaobaterias/bateria-ampera-60ah-12v-baixa-manutencao-brinde-terminais-preco-na-troca"
+      }
+     ],
+     "ofertas": {
+      "prazo": "expedição 48h úteis",
+      "taxa": "frete por CEP",
+      "pagamento": "Pix/boleto 10% off; 10x"
+     }
+    },
+    {
+     "nome": "Baterias Freitas Caxias",
+     "site": "https://bateriasfreitascaxias.com.br/",
+     "lido": true,
+     "precos": [],
+     "nota": "página Moura 60 sem preço, só garantia 24m"
+    },
+    {
+     "nome": "Magazine Luiza",
+     "lido": true,
+     "precos": [
+      {
+       "item": "moura_60",
+       "modelo": "M60GD (edcarbaterias), menor da busca",
+       "avista": 589.0,
+       "parcelado": "8x 73,63",
+       "troca": "sem menção",
+       "instalacao": false,
+       "url": "https://www.magazineluiza.com.br/busca/bateria+moura+m60gd+60ah/",
+       "var_pct": 0.0
+      }
+     ]
+    },
+    {
+     "nome": "Forte Baterias",
+     "lido": true,
+     "nota": "site fortebaterias.com.br é de Belo Horizonte-MG; não atua na região. Sugere retirar da lista."
+    },
+    {
+     "nome": "Jajá Baterias",
+     "lido": false,
+     "motivo": "site deu erro (client_error)"
+    },
+    {
+     "nome": "Heliar Express",
+     "lido": false,
+     "motivo": "nenhuma página do serviço encontrada na busca"
+    },
+    {
+     "nome": "Mercado Livre",
+     "lido": false,
+     "motivo": "erro de leitura (client_error)"
+    },
+    {
+     "nome": "Carrefour",
+     "lido": false,
+     "motivo": "erro de leitura (client_error)"
+    },
+    {
+     "nome": "Baterias Fernando Susin",
+     "lido": false,
+     "motivo": "não apareceu na busca desta vez"
+    }
+   ],
+   "concorrentes_novos_vistos": [],
+   "anuncios": {
+    "google_transparencia": "não foi possível ler: nenhum link da Central de Transparência veio da busca; URL digitada é bloqueada (PROVENANCE_REQUIRED)",
+    "meta_biblioteca": "não foi possível ler: robots_disallowed",
+    "google_organico": "WebSearch não mostra anúncios pagos. 'bateria automotiva POA entrega': awr-connect-boost.lovable.app 1º e 2º, porto-battery-boost.lovable.app (AWR) 3º, awrbaterias.com.br, Total Baterias, DISK POA, bateriasportoalegre.com.br. Demais buscas (Canoas, Gravataí, estacionária, entrega POA) trouxeram só diretórios e marketplaces."
+   }
   }
  ]
 }
